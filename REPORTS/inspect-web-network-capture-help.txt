@@ -1,0 +1,38 @@
+rea inspect-web-network-capture ΓÇö Inspect retained HAR, native mitmproxy, Fiddler SAZ or aioquic qlog records without fetching recorded URLs
+
+Usage: rea inspect-web-network-capture <capturePath> <har|mitmproxy|saz|qlog> [options]
+
+Arguments:
+  capturePath  Local capture path
+  format       Producer capture format
+
+Options:
+  --record <array>                                           Zero-based producer ordinals; repeat to select several
+  --max-input-bytes <value>                                  Complete capture, expanded SAZ member and protobuf descriptor admission in bytes (default 33554432); applies to the next call without restart. Does not raise worker heap, reply or client limits.
+  --max-reply-bytes <value>                                  Complete decoder reply and protobuf working representation allowance in bytes (default 100663296); applies to the next call without restart. Record selection occurs after complete decoding. Does not raise worker heap or client receive limits.
+  --max-nesting-depth <value>                                Capture/parser nesting allowance (default 64, maximum 996, reserving the enclosing reply/Evidence levels within REA JSON representation); applies on the next call without restart. Does not make malformed or unsupported structures valid.
+  --protobuf-framing <auto|raw|grpc|grpc-web|grpc-web-text>  Override framing for selected retained binary bodies (default: auto)
+  --protobuf-body-pointer <array>                            Exact body pointers; repeat to select several
+  --protobuf-schema <string>                                 Local compiled FileDescriptorSet path
+  --protobuf-message <string>                                Fully qualified message type in the descriptor set
+  --sensitive-value <array>                                  Literal string values explicitly marked sensitive; repeat as needed
+  --capture-timeout-ms <value>                               Capture wall-clock deadline in milliseconds (default 30000), from decoder start through process exit. Omitted means 30000 and applies on the next capture. deadlineExpired returns no partial capture. Does not raise the separately selected max_input_bytes, max_reply_bytes or max_nesting_depth budgets.
+  --detail <complete|summary>                                Omit for complete Evidence when it fits the agent result budget (32768 compact JSON bytes by default, about 11k tokens) and its summary otherwise; complete always delivers everything; summary needs --evidence_output
+  --evidence_output <string>                                 Save complete Evidence as a bundle; required for summary delivery. Never overwrites.
+
+Custom Global Options:
+  --timings  Write measured command timing to stderr.
+
+Global Options:
+  --columns <fields>                          Comma-separated row fields for --format csv or tsv, in output order
+  --filter-output <keys>                      Filter output by key paths (e.g. foo,bar.baz,a[0,3])
+  --format <toon|json|yaml|md|jsonl|csv|tsv>  Output format
+  --full-output                               Show full output envelope
+  --help                                      Show help
+  --json                                      Shorthand for --format json
+  --llms, --llms-full                         Print LLM-readable manifest
+  --no-retain                                 Write no over-budget result to the retained-Evidence cache
+  --schema                                    Show JSON Schema for command
+  --token-count                               Print token count of output (instead of output)
+  --token-limit <n>                           Limit output to n tokens
+  --token-offset <n>                          Skip first n tokens of output

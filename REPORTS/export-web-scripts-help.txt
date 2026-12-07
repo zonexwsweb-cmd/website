@@ -1,0 +1,24 @@
+rea export-web-scripts ΓÇö Export retained website scripts into an absent directory for static JavaScript analysis
+
+Usage: rea export-web-scripts <capturePath> <outputDirectory> [options]
+
+Arguments:
+  capturePath      Saved inspect_web_page or capture_browser_scenario JSON, normalized result or complete Evidence; a relative path resolves against the current directory
+  outputDirectory  Absent directory for verified scripts and manifest; its parent must exist. A relative path resolves against the current directory
+
+Custom Global Options:
+  --timings  Write measured command timing to stderr.
+
+Global Options:
+  --columns <fields>                          Comma-separated row fields for --format csv or tsv, in output order
+  --filter-output <keys>                      Filter output by key paths (e.g. foo,bar.baz,a[0,3])
+  --format <toon|json|yaml|md|jsonl|csv|tsv>  Output format
+  --full-output                               Show full output envelope
+  --help                                      Show help
+  --json                                      Shorthand for --format json
+  --llms, --llms-full                         Print LLM-readable manifest
+  --no-retain                                 Write no over-budget result to the retained-Evidence cache
+  --schema                                    Show JSON Schema for command
+  --token-count                               Print token count of output (instead of output)
+  --token-limit <n>                           Limit output to n tokens
+  --token-offset <n>                          Skip first n tokens of output

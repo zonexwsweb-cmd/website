@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — Vapier</title>
+  <meta name="description" content="Review the items in your shopping cart and proceed to checkout.">
+  <link rel="preload" as="font" href="../assets/fonts/Montserrat-variable.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/Audiowide-Regular.ttf" type="font/truetype" crossorigin>
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body class="template-cart">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">Free shipping on orders over $50 &mdash; <a href="collection.html">Shop Now</a><button class="announcement-bar__close" aria-label="Close announcement">×</button></div>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner hide-mobile">
+        <div class="site-header__logo-wrap">
+          <a href="../index.html" aria-label="Vapier Home">
+            <img class="site-header__logo site-header__logo--main" src="../assets/images/logo.png" alt="Vapier" width="160" height="40">
+          </a>
+        </div>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list" role="list">
+            <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+            <li class="nav-item nav-item--mega">
+              <a href="collection.html" class="nav-link">Shop</a>
+              <div class="mega-menu">
+                <div class="mega-menu__inner">
+                  <div><p class="mega-menu__col-heading">Devices</p><a href="collection.html" class="mega-menu__link">All Products</a><a href="collection.html" class="mega-menu__link">Vape Kits</a><a href="collection.html" class="mega-menu__link">Vape Pods</a></div>
+                  <div><p class="mega-menu__col-heading">Consumables</p><a href="collection.html" class="mega-menu__link">E-Liquids</a><a href="collection.html" class="mega-menu__link">Vape Coils</a><a href="collection.html" class="mega-menu__link">Clearance</a></div>
+                  <div><p class="mega-menu__col-heading">By Brand</p><a href="collection.html" class="mega-menu__link">Aspire</a><a href="collection.html" class="mega-menu__link">Smok</a><a href="collection.html" class="mega-menu__link">Vaporesso</a></div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a href="product.html" class="nav-link">Products</a></li>
+            <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">Pages</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <button class="header-icon-btn" aria-label="Search" data-search-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+          <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></a>
+          <button class="header-icon-btn" aria-label="Cart" data-cart-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count">0</span></button>
+        </div>
+      </div>
+      <div class="header-mobile hide-desktop">
+        <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a href="../index.html"><img src="../assets/images/logo.png" alt="Vapier" class="site-header__logo" width="120" height="30"></a>
+        <div class="flex gap-4 items-center">
+          <button class="header-icon-btn" aria-label="Search" data-search-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+          <button class="header-icon-btn" aria-label="Cart" data-cart-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count">0</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="nav-drawer" aria-label="Mobile navigation">
+    <div class="nav-drawer__header"><a href="../index.html"><img src="../assets/images/logo.png" alt="Vapier" width="100" height="25"></a><button class="nav-drawer__close" aria-label="Close menu">×</button></div>
+    <ul class="nav-drawer__list" role="list">
+      <li class="nav-drawer__item"><a href="../index.html" class="nav-drawer__link">Home</a></li>
+      <li class="nav-drawer__item"><a href="collection.html" class="nav-drawer__link">Shop</a></li>
+      <li class="nav-drawer__item"><a href="product.html" class="nav-drawer__link">Products</a></li>
+      <li class="nav-drawer__item"><a href="blog.html" class="nav-drawer__link">Blog</a></li>
+      <li class="nav-drawer__item"><a href="about.html" class="nav-drawer__link">About</a></li>
+      <li class="nav-drawer__item"><a href="contact.html" class="nav-drawer__link">Contact</a></li>
+      <li class="nav-drawer__item"><a href="faq.html" class="nav-drawer__link">FAQ</a></li>
+      <li class="nav-drawer__item"><a href="wishlist.html" class="nav-drawer__link">Wishlist</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-modal__backdrop" data-search-close></div>
+    <div class="search-modal__box">
+      <form action="search.html" method="get" role="search">
+        <div class="search-form">
+          <label for="search-input" class="visually-hidden">Search</label>
+          <input id="search-input" name="q" type="search" class="search-input" placeholder="Search products…" autocomplete="off">
+          <button type="submit" class="search-btn" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        </div>
+      </form>
+      <button class="btn btn--outline btn--sm" style="margin-top:16px;" data-search-close>Close</button>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
+    <div class="cart-drawer__header"><h2 class="cart-drawer__title">Your Cart</h2><button class="cart-drawer__close" aria-label="Close cart" data-cart-close>×</button></div>
+    <div class="cart-drawer__body"></div>
+    <div class="cart-drawer__footer" style="display:none;"><div class="cart-subtotal"><span>Subtotal</span><span class="cart-subtotal-amount">$0.00</span></div><a href="cart.html" class="btn btn--outline btn--full" style="margin-bottom:10px;">View Cart</a><a href="cart.html" class="btn btn--primary btn--full">Checkout</a></div>
+  </aside>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-section" aria-label="Page banner">
+    <div class="container"><div class="breadcrumb-inner">
+      <h1 class="breadcrumb-title">Shopping Cart</h1>
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb navigation">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span class="breadcrumb-current" aria-current="page">Shopping Cart</span>
+      </nav>
+    </div></div>
+  </div>
+
+  <main id="main-content" role="main">
+    <section class="section">
+      <div class="container">
+        <div class="cart-layout">
+
+          <!-- Cart Table -->
+          <div class="cart-table-wrap">
+            <table class="cart-table" aria-label="Cart items">
+              <thead>
+                <tr>
+                  <th scope="col">Product</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Total</th>
+                  <th scope="col"><span class="visually-hidden">Remove</span></th>
+                </tr>
+              </thead>
+              <tbody>
+
+                <tr class="cart-item" data-cart-item="prod-001">
+                  <td class="cart-item__product">
+                    <a href="product.html" class="cart-item__image-link" aria-label="View SMOK Novo Cartridge">
+                      <img src="../assets/images/p-smok-novo-cartridge.webp" alt="SMOK Novo Cartridge" width="80" height="80" loading="lazy" class="cart-item__img">
+                    </a>
+                    <div class="cart-item__details">
+                      <a href="product.html" class="cart-item__name">SMOK Novo Cartridge</a>
+                      <p class="cart-item__variant">30ml</p>
+                    </div>
+                  </td>
+                  <td class="cart-item__price" data-label="Price">$12.99</td>
+                  <td class="cart-item__qty" data-label="Quantity">
+                    <div class="qty-control" role="group" aria-label="Quantity for SMOK Novo Cartridge">
+                      <button class="qty-btn" aria-label="Decrease quantity" data-qty-decrease>−</button>
+                      <input type="number" class="qty-input" value="2" min="1" max="99" aria-label="Quantity">
+                      <button class="qty-btn" aria-label="Increase quantity" data-qty-increase>+</button>
+                    </div>
+                  </td>
+                  <td class="cart-item__total" data-label="Total">$25.98</td>
+                  <td class="cart-item__remove">
+                    <button class="cart-item__remove-btn" aria-label="Remove SMOK Novo Cartridge from cart" data-remove-item="prod-001">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </td>
+                </tr>
+
+                <tr class="cart-item" data-cart-item="prod-004">
+                  <td class="cart-item__product">
+                    <a href="product.html" class="cart-item__image-link" aria-label="View AIO Vape Kit">
+                      <img src="../assets/images/p-aio-vape-kit.webp" alt="AIO Vape Kit" width="80" height="80" loading="lazy" class="cart-item__img">
+                    </a>
+                    <div class="cart-item__details">
+                      <a href="product.html" class="cart-item__name">AIO Vape Kit</a>
+                      <p class="cart-item__variant">Black</p>
+                    </div>
+                  </td>
+                  <td class="cart-item__price" data-label="Price">$49.99</td>
+                  <td class="cart-item__qty" data-label="Quantity">
+                    <div class="qty-control" role="group" aria-label="Quantity for AIO Vape Kit">
+                      <button class="qty-btn" aria-label="Decrease quantity" data-qty-decrease>−</button>
+                      <input type="number" class="qty-input" value="1" min="1" max="99" aria-label="Quantity">
+                      <button class="qty-btn" aria-label="Increase quantity" data-qty-increase>+</button>
+                    </div>
+                  </td>
+                  <td class="cart-item__total" data-label="Total">$49.99</td>
+                  <td class="cart-item__remove">
+                    <button class="cart-item__remove-btn" aria-label="Remove AIO Vape Kit from cart" data-remove-item="prod-004">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                    </button>
+                  </td>
+                </tr>
+
+              </tbody>
+            </table>
+
+            <div class="cart-actions">
+              <a href="collection.html" class="btn btn--outline" aria-label="Continue shopping">← Continue Shopping</a>
+            </div>
+          </div>
+
+          <!-- Cart Summary -->
+          <div class="cart-summary" aria-label="Order summary">
+            <h2 class="cart-summary__title">Order Summary</h2>
+
+            <div class="cart-summary__row">
+              <span>Subtotal</span>
+              <span class="cart-summary__value">$75.97</span>
+            </div>
+            <div class="cart-summary__row">
+              <span>Shipping</span>
+              <span class="cart-summary__value cart-summary__value--muted">Calculated at checkout</span>
+            </div>
+            <div class="cart-summary__row cart-summary__row--total">
+              <span>Total</span>
+              <span class="cart-summary__value cart-summary__value--total">$75.97</span>
+            </div>
+
+            <a href="#" class="btn btn--primary btn--full" aria-label="Proceed to checkout" style="margin-top:var(--space-6);">Checkout</a>
+            <p class="cart-summary__continue"><a href="collection.html">or continue shopping</a></p>
+
+            <div class="cart-note" style="margin-top:var(--space-6);">
+              <label for="cart-note-input" class="cart-note__label">Order Note</label>
+              <textarea id="cart-note-input" name="note" class="cart-note__textarea" rows="3" placeholder="Add a note to your order…" aria-label="Order note"></textarea>
+            </div>
+
+            <div class="cart-security" style="margin-top:var(--space-4);" aria-label="Security assurances">
+              <p class="cart-security__text">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Secure 256-bit SSL encrypted checkout
+              </p>
+              <p class="cart-security__text">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                Visa, Mastercard, PayPal &amp; more accepted
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><img src="../assets/images/logo-white.png" alt="Vapier" class="footer-logo" width="140" height="35" loading="lazy"><p class="footer-brand__desc">Your trusted vaping destination. Premium devices, e-liquids and accessories.</p><div class="footer-socials"><a href="#" class="footer-social-link" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" class="footer-social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></div></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Online Help</h3><ul class="footer-menu"><li><a href="faq.html">Help Portal</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="faq.html">Delivery Information</a></li><li><a href="faq.html">Returns</a></li></ul></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Company</h3><ul class="footer-menu"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">Privacy Policy</a></li><li><a href="about.html">Terms</a></li></ul></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Account</h3><ul class="footer-menu"><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">Cart</a></li><li><a href="contact.html">Order Tracking</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p class="footer-copyright">&copy; 2024 Vapier. All rights reserved. Demonstration template.</p><div class="footer-payment"><img src="../assets/images/payment-icons.png" alt="Payment methods" width="200" height="24" loading="lazy"></div></div>
+    </div>
+  </footer>
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>
+

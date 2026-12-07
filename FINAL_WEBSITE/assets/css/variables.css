@@ -1,0 +1,125 @@
+/* ============================================================
+   VAPIER DESIGN TOKENS — variables.css
+   Source: Phase 01 audit of css-variables.css + rendered HTML
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors ── */
+  --color-primary:        #bd0028;
+  --color-primary-15:     rgba(189, 0, 40, 0.15);
+  --color-primary-25:     rgba(189, 0, 40, 0.25);
+  --color-primary-50:     rgba(189, 0, 40, 0.5);
+  --color-primary-75:     rgba(189, 0, 40, 0.75);
+  --color-secondary:      #ff9600;
+  --color-hover:          #bd0028;
+
+  /* ── Neutrals ── */
+  --color-black:          #000000;
+  --color-white:          #ffffff;
+  --color-body-bg:        #ffffff;
+  --color-gray-dark:      #000000;
+  --color-gray-mid:       #767676;   /* WCAG AA min on white */
+  --color-text:           #767676;   /* Upgraded from #868686 for AA compliance */
+  --color-text-light:     rgba(118, 118, 118, 0.6);
+  --color-border:         #e6e6e6;
+  --color-border-light:   rgba(230, 230, 230, 0.5);
+
+  /* ── Header ── */
+  --color-header-bg:      #ffffff;
+  --color-header-text:    #000000;
+  --color-header-hover:   #bd0028;
+
+  /* ── Navigation ── */
+  --color-nav-text:       #000000;
+  --color-nav-hover:      #000000;
+  --color-nav-dropdown-bg:#ffffff;
+  --color-nav-dropdown:   #767676;
+  --color-nav-dd-hover:   #000000;
+
+  /* ── Footer ── */
+  --color-footer-bg:      #111111;
+  --color-footer-text:    #aaaaaa;
+  --color-footer-heading: #ffffff;
+  --color-footer-hover:   #bd0028;
+  --color-footer-border:  rgba(255,255,255,0.1);
+
+  /* ── Typography ── */
+  --font-heading:         'Audiowide', sans-serif;
+  --font-body:            'Montserrat', sans-serif;
+  --font-size-base:       14px;
+  --font-size-sm:         12px;
+  --font-size-xs:         11px;
+  --font-size-lg:         16px;
+  --font-size-xl:         18px;
+  --font-size-2xl:        20px;
+  --font-size-3xl:        24px;
+  --font-size-4xl:        30px;
+  --font-size-5xl:        40px;
+  --font-size-hero:       80px;
+
+  --line-height-base:     1.6;
+  --line-height-heading:  1.2;
+  --line-height-tight:    1.0;
+
+  --font-weight-light:    300;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+  --letter-spacing-wide:  0.1em;
+  --letter-spacing-wider: 0.15em;
+
+  /* ── Spacing ── */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ── Layout ── */
+  --container-max:        1770px;
+  --container-pad:        clamp(16px, 3vw, 60px);
+  --section-pad-y:        clamp(40px, 6vw, 80px);
+
+  /* ── Borders ── */
+  --radius-none:          0px;
+  --radius-sm:            2px;
+  --radius-md:            4px;
+  --radius-full:          9999px;
+  --border-width:         1px;
+  --border-width-2:       2px;
+
+  /* ── Shadows ── */
+  --shadow-sm:  0 1px 4px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 16px rgba(0,0,0,0.12);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,0.16);
+  --shadow-xl:  0 16px 48px rgba(0,0,0,0.20);
+
+  /* ── Transitions ── */
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+
+  /* ── Z-index layers ── */
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:    10;
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-overlay:   300;
+  --z-modal:     400;
+  --z-toast:     500;
+
+  /* ── Product card ── */
+  --card-img-ratio:   5 / 6;    /* 330×390 reference */
+  --card-bg:          #ffffff;
+  --card-border:      var(--color-border);
+}

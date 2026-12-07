@@ -1,0 +1,112 @@
+/* ============================================================
+   TYPOGRAPHY — typography.css
+   Font declarations and type scale
+   ============================================================ */
+
+/* ── Self-hosted fonts ── */
+@font-face {
+  font-family: 'Audiowide';
+  src: url('../fonts/Audiowide-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Montserrat variable — normal upright only. The captured woff2 files are
+   both upright variants (JTUQjIg1 = regular/upright, JTUSjIg1 = thin italic
+   per Google Fonts naming). We declare the larger file for normal weight range
+   and restrict italic to synthesised oblique to avoid incorrect italicisation
+   of body text. */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/Montserrat-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic variant — only applied when explicitly requested via font-style:italic */
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../fonts/Montserrat-italic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ── Feather icon font ── */
+@font-face {
+  font-family: 'feather';
+  src: url('../fonts/feather.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="feather-"],
+[class*=" feather-"] {
+  font-family: 'feather' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Heading scale ── */
+h1 { font-size: clamp(28px, 5vw, var(--font-size-hero)); }
+h2 { font-size: clamp(22px, 3.5vw, var(--font-size-5xl)); }
+h3 { font-size: clamp(18px, 2.5vw, var(--font-size-3xl)); }
+h4 { font-size: var(--font-size-xl); }
+h5 { font-size: var(--font-size-lg); }
+h6 { font-size: var(--font-size-base); }
+
+/* ── Utility classes ── */
+.font-heading { font-family: var(--font-heading); }
+.font-body    { font-family: var(--font-body); }
+
+.text-xs  { font-size: var(--font-size-xs); }
+.text-sm  { font-size: var(--font-size-sm); }
+.text-base{ font-size: var(--font-size-base); }
+.text-lg  { font-size: var(--font-size-lg); }
+.text-xl  { font-size: var(--font-size-xl); }
+.text-2xl { font-size: var(--font-size-2xl); }
+.text-3xl { font-size: var(--font-size-3xl); }
+.text-4xl { font-size: var(--font-size-4xl); }
+
+.font-light    { font-weight: var(--font-weight-light); }
+.font-regular  { font-weight: var(--font-weight-regular); }
+.font-medium   { font-weight: var(--font-weight-medium); }
+.font-semibold { font-weight: var(--font-weight-semibold); }
+.font-bold     { font-weight: var(--font-weight-bold); }
+
+.text-center { text-align: center; }
+.text-left   { text-align: left; }
+.text-right  { text-align: right; }
+.text-upper  { text-transform: uppercase; }
+.text-primary{ color: var(--color-primary); }
+.text-white  { color: var(--color-white); }
+.text-muted  { color: var(--color-text-light); }
+
+.tracking-wide  { letter-spacing: var(--letter-spacing-wide); }
+.tracking-wider { letter-spacing: var(--letter-spacing-wider); }
+
+/* ── Section heading ── */
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(18px, 2.5vw, var(--font-size-4xl));
+  font-weight: var(--font-weight-regular);
+  letter-spacing: var(--letter-spacing-wide);
+  color: var(--color-black);
+  text-transform: uppercase;
+}
+
+.section-subtitle {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  margin-top: var(--space-3);
+  line-height: var(--line-height-base);
+}

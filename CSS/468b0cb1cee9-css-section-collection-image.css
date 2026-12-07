@@ -1,0 +1,14 @@
+.wpbingo-section--collections-image .collection-item {
+  position: relative;
+}
+.wpbingo-section--collections-image .collection-item__title .collection-item__link {
+  display: inline-block;
+  margin-top: 15px;
+}
+.wpbingo-section--collections-image .collection-item img{
+  margin: auto;
+  clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%, 0 22%);
+} 
+.wpbingo-section--collections-image .slick-arrow {
+  top: calc(50% - 23px);
+}

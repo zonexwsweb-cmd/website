@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Vapier</title>
+  <meta name="description" content="Read the latest vaping guides, tips, product reviews and industry news from the Vapier team.">
+  <link rel="preload" as="font" href="../assets/fonts/Montserrat-variable.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="../assets/fonts/Audiowide-Regular.ttf" type="font/truetype" crossorigin>
+  <link rel="stylesheet" href="../assets/css/variables.css">
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/typography.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body class="template-blog">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">Free shipping on orders over $50 &mdash; <a href="collection.html">Shop Now</a><button class="announcement-bar__close" aria-label="Close announcement">×</button></div>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner hide-mobile">
+        <div class="site-header__logo-wrap">
+          <a href="../index.html" aria-label="Vapier Home">
+            <img class="site-header__logo site-header__logo--main" src="../assets/images/logo.png" alt="Vapier" width="160" height="40">
+          </a>
+        </div>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <ul class="nav-list" role="list">
+            <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+            <li class="nav-item nav-item--mega">
+              <a href="collection.html" class="nav-link">Shop</a>
+              <div class="mega-menu">
+                <div class="mega-menu__inner">
+                  <div><p class="mega-menu__col-heading">Devices</p><a href="collection.html" class="mega-menu__link">All Products</a><a href="collection.html" class="mega-menu__link">Vape Kits</a><a href="collection.html" class="mega-menu__link">Vape Pods</a></div>
+                  <div><p class="mega-menu__col-heading">Consumables</p><a href="collection.html" class="mega-menu__link">E-Liquids</a><a href="collection.html" class="mega-menu__link">Vape Coils</a><a href="collection.html" class="mega-menu__link">Clearance</a></div>
+                  <div><p class="mega-menu__col-heading">By Brand</p><a href="collection.html" class="mega-menu__link">Aspire</a><a href="collection.html" class="mega-menu__link">Smok</a><a href="collection.html" class="mega-menu__link">Vaporesso</a></div>
+                </div>
+              </div>
+            </li>
+            <li class="nav-item"><a href="product.html" class="nav-link">Products</a></li>
+            <li class="nav-item"><a href="blog.html" class="nav-link active" aria-current="page">Blog</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link">Pages</a></li>
+          </ul>
+        </nav>
+        <div class="header-icons">
+          <button class="header-icon-btn" aria-label="Search" data-search-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+          <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></a>
+          <button class="header-icon-btn" aria-label="Cart" data-cart-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count">0</span></button>
+        </div>
+      </div>
+      <div class="header-mobile hide-desktop">
+        <button class="hamburger-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <a href="../index.html"><img src="../assets/images/logo.png" alt="Vapier" class="site-header__logo" width="120" height="30"></a>
+        <div class="flex gap-4 items-center">
+          <button class="header-icon-btn" aria-label="Search" data-search-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+          <button class="header-icon-btn" aria-label="Cart" data-cart-open><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count">0</span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="nav-drawer" aria-label="Mobile navigation">
+    <div class="nav-drawer__header"><a href="../index.html"><img src="../assets/images/logo.png" alt="Vapier" width="100" height="25"></a><button class="nav-drawer__close" aria-label="Close menu">×</button></div>
+    <ul class="nav-drawer__list" role="list">
+      <li class="nav-drawer__item"><a href="../index.html" class="nav-drawer__link">Home</a></li>
+      <li class="nav-drawer__item"><a href="collection.html" class="nav-drawer__link">Shop</a></li>
+      <li class="nav-drawer__item"><a href="product.html" class="nav-drawer__link">Products</a></li>
+      <li class="nav-drawer__item"><a href="blog.html" class="nav-drawer__link">Blog</a></li>
+      <li class="nav-drawer__item"><a href="about.html" class="nav-drawer__link">About</a></li>
+      <li class="nav-drawer__item"><a href="contact.html" class="nav-drawer__link">Contact</a></li>
+      <li class="nav-drawer__item"><a href="faq.html" class="nav-drawer__link">FAQ</a></li>
+      <li class="nav-drawer__item"><a href="wishlist.html" class="nav-drawer__link">Wishlist</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <!-- Search Modal -->
+  <div class="search-modal" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-modal__backdrop" data-search-close></div>
+    <div class="search-modal__box">
+      <form action="search.html" method="get" role="search">
+        <div class="search-form">
+          <label for="search-input" class="visually-hidden">Search</label>
+          <input id="search-input" name="q" type="search" class="search-input" placeholder="Search products…" autocomplete="off">
+          <button type="submit" class="search-btn" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></button>
+        </div>
+      </form>
+      <button class="btn btn--outline btn--sm" style="margin-top:16px;" data-search-close>Close</button>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside class="cart-drawer" role="complementary" aria-label="Shopping cart">
+    <div class="cart-drawer__header"><h2 class="cart-drawer__title">Your Cart</h2><button class="cart-drawer__close" aria-label="Close cart" data-cart-close>×</button></div>
+    <div class="cart-drawer__body"></div>
+    <div class="cart-drawer__footer" style="display:none;"><div class="cart-subtotal"><span>Subtotal</span><span class="cart-subtotal-amount">$0.00</span></div><a href="cart.html" class="btn btn--outline btn--full" style="margin-bottom:10px;">View Cart</a><a href="cart.html" class="btn btn--primary btn--full">Checkout</a></div>
+  </aside>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-section breadcrumb-section--image" aria-label="Page banner">
+    <div class="breadcrumb-bg" style="background-image:url('../assets/images/bg-breadcrumb.webp');" role="img" aria-label="Blog banner"></div>
+    <div class="container"><div class="breadcrumb-inner">
+      <h1 class="breadcrumb-title">Blog</h1>
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb navigation">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span class="breadcrumb-current" aria-current="page">Blog</span>
+      </nav>
+    </div></div>
+  </div>
+
+  <main id="main-content" role="main">
+    <section class="section">
+      <div class="container">
+
+        <!-- Tag Filter -->
+        <div class="blog-tags" role="group" aria-label="Filter articles by tag">
+          <button class="blog-tag-btn active" aria-pressed="true">All</button>
+          <button class="blog-tag-btn" aria-pressed="false">Guide</button>
+          <button class="blog-tag-btn" aria-pressed="false">Tips</button>
+          <button class="blog-tag-btn" aria-pressed="false">Review</button>
+          <button class="blog-tag-btn" aria-pressed="false">News</button>
+          <button class="blog-tag-btn" aria-pressed="false">Lifestyle</button>
+        </div>
+
+        <!-- Featured Article -->
+        <article class="blog-featured" aria-label="Featured article">
+          <div class="blog-featured__image-wrap">
+            <a href="article.html" aria-label="Read A Complete Beginner's Guide to Vaping">
+              <img src="../assets/images/blog-article-1.webp" alt="A Complete Beginner's Guide to Vaping" width="800" height="450" loading="lazy">
+            </a>
+          </div>
+          <div class="blog-featured__content">
+            <div class="blog-featured__meta">
+              <span class="blog-tag-label">Guide</span>
+              <time datetime="2024-11-15">November 15, 2024</time>
+            </div>
+            <h2 class="blog-featured__title"><a href="article.html">A Complete Beginner's Guide to Vaping</a></h2>
+            <p class="blog-featured__excerpt">New to vaping and not sure where to start? We cover everything from choosing your first device to understanding nicotine strengths, coil resistance, and e-liquid ratios — so you can make a confident, informed choice before you buy.</p>
+            <a href="article.html" class="btn btn--primary" aria-label="Read A Complete Beginner's Guide to Vaping">Read More</a>
+          </div>
+        </article>
+
+        <!-- Blog Card Grid -->
+        <div class="blog-grid grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:var(--space-12);">
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read Pod System vs Vape Mod">
+              <img src="../assets/images/blog-article-1.webp" alt="Pod System vs Vape Mod" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">Comparison</span>
+                <time datetime="2024-10-28">Oct 28, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">Pod System vs Vape Mod</a></h3>
+              <p class="blog-card__excerpt">Trying to decide between a pod system and a full mod setup? We break down the key differences in size, power, battery life and price so you can find the right fit.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read Pod System vs Vape Mod">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read Understanding Nicotine Salts">
+              <img src="../assets/images/blog-article-2.webp" alt="Understanding Nicotine Salts" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">Science</span>
+                <time datetime="2024-10-10">Oct 10, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">Understanding Nicotine Salts</a></h3>
+              <p class="blog-card__excerpt">Nicotine salts deliver a smoother hit at higher concentrations. Here's the chemistry behind them, how they compare to freebase nicotine, and when to choose each.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read Understanding Nicotine Salts">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read How to Maintain Your Vape">
+              <img src="../assets/images/blog-article-3.webp" alt="How to Maintain Your Vape" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">Tips</span>
+                <time datetime="2024-09-22">Sep 22, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">How to Maintain Your Vape</a></h3>
+              <p class="blog-card__excerpt">Regular cleaning and coil changes are the difference between a great vape and a burnt one. This step-by-step guide covers weekly and monthly maintenance routines.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read How to Maintain Your Vape">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read Top 5 E-Liquid Flavours of 2024">
+              <img src="../assets/images/blog-article-4.webp" alt="Top 5 E-Liquid Flavours of 2024" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">Review</span>
+                <time datetime="2024-09-05">Sep 5, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">Top 5 E-Liquid Flavours of 2024</a></h3>
+              <p class="blog-card__excerpt">From tropical fruit blends to creamy desserts, we've taste-tested hundreds of e-liquids this year. These five flavours rose to the top of every category.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read Top 5 E-Liquid Flavours of 2024">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read Vaping Regulations Explained">
+              <img src="../assets/images/blog-article-5.webp" alt="Vaping Regulations Explained" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">News</span>
+                <time datetime="2024-08-18">Aug 18, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">Vaping Regulations Explained</a></h3>
+              <p class="blog-card__excerpt">Legislation around vaping products continues to evolve. We explain the current rules on tank capacity, nicotine limits, and age restrictions in plain language.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read Vaping Regulations Explained">Read More →</a>
+            </div>
+          </article>
+
+          <article class="blog-card">
+            <a href="article.html" class="blog-card__image-link" aria-label="Read Choosing Your First Vape">
+              <img src="../assets/images/blog-article-6.webp" alt="Choosing Your First Vape" width="400" height="260" loading="lazy" class="blog-card__img">
+            </a>
+            <div class="blog-card__content">
+              <div class="blog-card__meta">
+                <span class="blog-tag-label">Guide</span>
+                <time datetime="2024-07-30">Jul 30, 2024</time>
+              </div>
+              <h3 class="blog-card__title"><a href="article.html">Choosing Your First Vape</a></h3>
+              <p class="blog-card__excerpt">With hundreds of devices on the market, picking your first vape can feel overwhelming. We've narrowed it down to the five best starter devices for 2024 and explained exactly who each one suits.</p>
+              <a href="article.html" class="blog-card__link" aria-label="Read Choosing Your First Vape">Read More →</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Pagination -->
+        <nav class="pagination" aria-label="Blog pagination" style="margin-top:var(--space-12);">
+          <a href="#" class="pagination__btn pagination__btn--prev" aria-label="Previous page">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </a>
+          <a href="#" class="pagination__btn active" aria-label="Page 1" aria-current="page">1</a>
+          <a href="#" class="pagination__btn" aria-label="Page 2">2</a>
+          <a href="#" class="pagination__btn" aria-label="Page 3">3</a>
+          <a href="#" class="pagination__btn pagination__btn--next" aria-label="Next page">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </nav>
+
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section" aria-label="Newsletter signup">
+      <div class="container"><div class="newsletter-inner"><div class="newsletter-text"><h2 class="newsletter-heading">Sign Up &amp; Save 10%</h2><p class="newsletter-desc">Sign up to our newsletter today and receive 10% OFF your first order.</p></div><div class="newsletter-form-wrap"><form class="newsletter-form" action="#" method="post" novalidate><label for="nl-email-blog" class="visually-hidden">Email address</label><input id="nl-email-blog" type="email" name="email" class="newsletter-input" placeholder="Enter your email address" required><button type="submit" class="newsletter-submit">Subscribe</button></form></div></div></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand"><img src="../assets/images/logo-white.png" alt="Vapier" class="footer-logo" width="140" height="35" loading="lazy"><p class="footer-brand__desc">Your trusted vaping destination. Premium devices, e-liquids and accessories.</p><div class="footer-socials"><a href="#" class="footer-social-link" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" class="footer-social-link" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></div></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Online Help</h3><ul class="footer-menu"><li><a href="faq.html">Help Portal</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="faq.html">Delivery Information</a></li><li><a href="faq.html">Returns</a></li></ul></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Company</h3><ul class="footer-menu"><li><a href="about.html">About Us</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">Privacy Policy</a></li><li><a href="about.html">Terms</a></li></ul></div>
+        <div class="footer-col"><h3 class="footer-col-title" data-toggle>Account</h3><ul class="footer-menu"><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">Cart</a></li><li><a href="contact.html">Order Tracking</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p class="footer-copyright">&copy; 2024 Vapier. All rights reserved. Demonstration template.</p><div class="footer-payment"><img src="../assets/images/payment-icons.png" alt="Payment methods" width="200" height="24" loading="lazy"></div></div>
+    </div>
+  </footer>
+
+  <script type="module" src="../assets/js/main.js"></script>
+</body>
+</html>
+
+

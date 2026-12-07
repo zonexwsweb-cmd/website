@@ -1,0 +1,4958 @@
+{
+  "discovered": 121,
+  "completed": [
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/?preview_theme_id=133489787016",
+      "name": "homepage-eb66195676",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all?preview_theme_id=133489787016",
+      "name": "collections-all-cb959aec41",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/?preview_theme_id=133489787016",
+      "name": "collections-all-edb6224687",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/?preview_theme_id=133489787016",
+      "name": "collections-0e61c9932b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/60ml-vape-juice?preview_theme_id=133489787016",
+      "name": "products-60ml-vape-juice-8c913f5c7a",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-nord-coils?preview_theme_id=133489787016",
+      "name": "products-smok-nord-coils-9cbcc6e455",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/disposable-sub-ohm-tank?preview_theme_id=133489787016",
+      "name": "products-disposable-sub-ohm-tank-ed4a902640",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/pop-extra-strawberry?preview_theme_id=133489787016",
+      "name": "products-pop-extra-strawberry-a3dbd4eb3d",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-novo-cartridge?preview_theme_id=133489787016",
+      "name": "products-smok-novo-cartridge-7ce872b085",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/aspire-nautilus-prime-rba-head?preview_theme_id=133489787016",
+      "name": "products-aspire-nautilus-prime-rba-head-6af79a6247",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/mi-pod-starter-kit?preview_theme_id=133489787016",
+      "name": "products-mi-pod-starter-kit-3531862d40",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/menthol-e-cigarette-kit?preview_theme_id=133489787016",
+      "name": "products-menthol-e-cigarette-kit-4dd979e170",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/geekvape-obelisk-pod-cartridge?preview_theme_id=133489787016",
+      "name": "products-geekvape-obelisk-pod-cartridge-818119bb2a",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/100ml-nic-salt-juice?preview_theme_id=133489787016",
+      "name": "products-100ml-nic-salt-juice-c59bb00039",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/dry-tobacco-30ml?preview_theme_id=133489787016",
+      "name": "products-dry-tobacco-30ml-2925edcf47",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/aio-vape-kit?preview_theme_id=133489787016",
+      "name": "products-aio-vape-kit-0a9dae0bbe",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/cool-melon-30ml-nic?preview_theme_id=133489787016",
+      "name": "products-cool-melon-30ml-nic-93b101da12",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion?preview_theme_id=133489787016",
+      "name": "blogs-fashion-bd6367691b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/kitchen-inspired-on-japanese?preview_theme_id=133489787016",
+      "name": "blogs-fashion-kitchen-inspired-on-japanese-4b8bda3eaa",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/aenean-commodo-ligula-eget-dolor?preview_theme_id=133489787016",
+      "name": "blogs-news-aenean-commodo-ligula-eget-dolor-93d5c5512e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news?preview_theme_id=133489787016",
+      "name": "blogs-news-0b7f7e5bb5",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/sed-mollis-eros-et-ultrices-tempus?preview_theme_id=133489787016",
+      "name": "blogs-news-sed-mollis-eros-et-ultrices-tempus-d58c9a153d",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/pages/about-us?preview_theme_id=133489787016",
+      "name": "pages-about-us-5e4d1e7b0b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/pages/contact?preview_theme_id=133489787016",
+      "name": "pages-contact-6cd3912dc8",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/pages/faqs?preview_theme_id=133489787016",
+      "name": "pages-faqs-84698f803e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/pages/faqs2?preview_theme_id=133489787016",
+      "name": "pages-faqs2-0f165ac691",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/pages/wishlist?preview_theme_id=133489787016",
+      "name": "pages-wishlist-6d91446e17",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/404?preview_theme_id=133489787016",
+      "name": "404-8c6d9e6165",
+      "status": 404
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-894c40c40e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cart?preview_theme_id=133489787016",
+      "name": "cart-314bca3772",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/best-vapes?preview_theme_id=133489787016",
+      "name": "collections-best-vapes-290e736c1a",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/clearance?preview_theme_id=133489787016",
+      "name": "collections-clearance-f13381274f",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vape-mods?preview_theme_id=133489787016",
+      "name": "collections-vape-mods-06bb2e2754",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vape-pods?preview_theme_id=133489787016",
+      "name": "collections-vape-pods-59a2546bb2",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vape-coils?preview_theme_id=133489787016",
+      "name": "collections-vape-coils-702dd25198",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vaping-tanks?preview_theme_id=133489787016",
+      "name": "collections-vaping-tanks-2b7d12fcf8",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all-product?preview_theme_id=133489787016",
+      "name": "collections-all-product-c75382a891",
+      "status": 404
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vendors?q=Joyetech&preview_theme_id=133489787016",
+      "name": "collections-vendors-d6e8e6d848",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vendors?q=Aspire&preview_theme_id=133489787016",
+      "name": "collections-vendors-b79da6a1de",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-rpm-2?preview_theme_id=133489787016",
+      "name": "products-smok-rpm-2-1c3bd5ae26",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vendors?q=Eleaf&preview_theme_id=133489787016",
+      "name": "collections-vendors-33813fc20b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vendors?q=Vaporesso&preview_theme_id=133489787016",
+      "name": "collections-vendors-cc6f524b92",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/renova-zero?preview_theme_id=133489787016",
+      "name": "products-renova-zero-db8e479ed3",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vendors?q=Smok&preview_theme_id=133489787016",
+      "name": "collections-vendors-49d96dd03b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/njoy-ace-device?preview_theme_id=133489787016",
+      "name": "products-njoy-ace-device-ecf14dd147",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/nautilus-aio-coils?preview_theme_id=133489787016",
+      "name": "products-nautilus-aio-coils-59290d53be",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/myblu-device-kit?preview_theme_id=133489787016",
+      "name": "products-myblu-device-kit-4dc5c8381d",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/e-liquid?preview_theme_id=133489787016",
+      "name": "collections-e-liquid-85feac4b5c",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/shop-coils?preview_theme_id=133489787016",
+      "name": "collections-shop-coils-0e2868a4c5",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/shop-e-liquids?preview_theme_id=133489787016",
+      "name": "collections-shop-e-liquids-15b0a6c2fd",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/shop-tanks?preview_theme_id=133489787016",
+      "name": "collections-shop-tanks-02a36a9940",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/shop-vap-kits?preview_theme_id=133489787016",
+      "name": "collections-shop-vap-kits-c1d427a41b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/vape-kits?preview_theme_id=133489787016",
+      "name": "collections-vape-kits-2e92e79fdb",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/100ml-nic-salt-juice?preview_theme_id=133489787016",
+      "name": "collections-all-products-100ml-nic-salt-juice-7b70c504e6",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/60ml-vape-juice?preview_theme_id=133489787016",
+      "name": "collections-all-products-60ml-vape-juice-5d7422f435",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/aio-vape-kit?preview_theme_id=133489787016",
+      "name": "collections-all-products-aio-vape-kit-83f9656146",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/aspire-nautilus-prime-rba-head?preview_theme_id=133489787016",
+      "name": "collections-all-products-aspire-nautilus-prime-rba-head-ddf58a740b",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/ciro-power-unit?preview_theme_id=133489787016",
+      "name": "collections-all-products-ciro-power-unit-b395acec6c",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/cool-melon-30ml-nic?preview_theme_id=133489787016",
+      "name": "collections-all-products-cool-melon-30ml-nic-7b031b3ab3",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/disposable-sub-ohm-tank?preview_theme_id=133489787016",
+      "name": "collections-all-products-disposable-sub-ohm-tank-a276783beb",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/dry-tobacco-30ml?preview_theme_id=133489787016",
+      "name": "collections-all-products-dry-tobacco-30ml-0cb09461c9",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all/products/e-liquid-included?preview_theme_id=133489787016",
+      "name": "collections-all-products-e-liquid-included-2b93261cad",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all?page=2&preview_theme_id=133489787016",
+      "name": "collections-all-7de7440e94",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/all?page=3&preview_theme_id=133489787016",
+      "name": "collections-all-9d7bcc44be",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections?preview_theme_id=133489787016",
+      "name": "collections-6a513145b1",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/frontpage?preview_theme_id=133489787016",
+      "name": "collections-frontpage-894ac80dcd",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/juul-battery-and-charger-kit?preview_theme_id=133489787016",
+      "name": "products-juul-battery-and-charger-kit-c4e125f032",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/e-liquid-included?preview_theme_id=133489787016",
+      "name": "products-e-liquid-included-f844432b48",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/for-smok-nord-2?preview_theme_id=133489787016",
+      "name": "products-for-smok-nord-2-a23053044d",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style?preview_theme_id=133489787016",
+      "name": "blogs-life-style-b2f7e86ff5",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts?preview_theme_id=133489787016",
+      "name": "blogs-shorts-bf5679e938",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-198362deef",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/a-beautiful-sunday-morning?preview_theme_id=133489787016",
+      "name": "blogs-fashion-a-beautiful-sunday-morning-1ded913c1a",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/traveling-solo-is-awesome?preview_theme_id=133489787016",
+      "name": "blogs-fashion-traveling-solo-is-awesome-de3217d0a3",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/2024?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-2024-4e16ee4dac",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-hot-853b2cd9b4",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/mimimal?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-mimimal-d2e581c942",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/simple?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-simple-980a815826",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-sport-638a7968d9",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-fashion-tagged-trend-128558dfa6",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-news-tagged-hot-be70da2293",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/tagged/simple?preview_theme_id=133489787016",
+      "name": "blogs-news-tagged-simple-ee8c308ede",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-news-tagged-sport-fe203e9ecc",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/news/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-news-tagged-trend-5c9d5cfff4",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-11bd6c7662",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/2024?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-2024-4248a327e9",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-hot-9f32c2db93",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/mimimal?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-mimimal-6b6764cefe",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/simple?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-simple-b377cf3eed",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-sport-e568a5dccb",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-tagged-trend-abb8b7e2f6",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/mobile-app-design?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-mobile-app-design-597056bfee",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/card-mockup-design?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-card-mockup-design-c6aa2c73fd",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/wine-gift-box-every-day?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-wine-gift-box-every-day-e47816f2aa",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/music-event-2022?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-music-event-2022-664e0adcb0",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/redesgin-concept?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-redesgin-concept-16eda90826",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/organic-drinking-water-for-you?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-organic-drinking-water-for-you-1b36d1fc41",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/smok-novo-cartridge?preview_theme_id=133489787016",
+      "name": "collections-best-vapes-products-smok-novo-cartridge-bd0a802509",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/menthol-e-cigarette-kit?preview_theme_id=133489787016",
+      "name": "collections-best-vapes-products-menthol-e-cigarette-kit-f170453895",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/dry-tobacco-30ml?preview_theme_id=133489787016",
+      "name": "collections-best-vapes-products-dry-tobacco-30ml-ce0f3b61be",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/strawberry-by-juice?preview_theme_id=133489787016",
+      "name": "products-strawberry-by-juice-f695198956",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/collections/frontpage?page=2&preview_theme_id=133489787016",
+      "name": "collections-frontpage-2e17356561",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/lorem-ipsum-dolor-sit-amet-enim?preview_theme_id=133489787016",
+      "name": "blogs-life-style-lorem-ipsum-dolor-sit-amet-enim-9e6a3aabb0",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/2024?preview_theme_id=133489787016",
+      "name": "blogs-life-style-tagged-2024-df50e8285e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-life-style-tagged-hot-2a931ed21e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/simple?preview_theme_id=133489787016",
+      "name": "blogs-life-style-tagged-simple-02a491b8bd",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-life-style-tagged-sport-cd3dca1d8d",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-life-style-tagged-trend-a188aad20e",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/mauris-ipsum-aliquam-libero?preview_theme_id=133489787016",
+      "name": "blogs-shorts-mauris-ipsum-aliquam-libero-70c51072d8",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-shorts-tagged-hot-f4a40b320a",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/mimimal?preview_theme_id=133489787016",
+      "name": "blogs-shorts-tagged-mimimal-a2a9c7ff20",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/simple?preview_theme_id=133489787016",
+      "name": "blogs-shorts-tagged-simple-ec80aee5a0",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-shorts-tagged-sport-b354725119",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-shorts-tagged-trend-4ac079c375",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/parallel-vs-series-mechanical-mods?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-parallel-vs-series-mechanical-mods-7bd85ae598",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/hot?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-tagged-hot-6d0c5e7895",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/mimimal?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-tagged-mimimal-c5cc87f1eb",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/sport?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-tagged-sport-b8c9c3ee2c",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/trend?preview_theme_id=133489787016",
+      "name": "blogs-swimwear-tagged-trend-a8cb7f7c66",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/books-that-open-knowledge?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-books-that-open-knowledge-247f162df3",
+      "status": 200
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/portfolio/web-design-development?preview_theme_id=133489787016",
+      "name": "blogs-portfolio-web-design-development-5e6f1682df",
+      "status": 200
+    }
+  ],
+  "failed": [],
+  "remaining": [],
+  "resources": [
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json",
+      "type": "other"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap",
+      "type": "link"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/icomoon.css?v=169732572375058918871718248100",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/feather.css?v=102398783625551263341718185416",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/wpbingo.css?v=140782895005728160771718185417",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-font.css?v=153919108092155439151718243038",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-variables.css?v=81031188583552596481718763889",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-effect.css?v=80863515430015255871718185416",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section.css?v=161071340142605199071729569999",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-site.css?v=19668556124984149381719802643",
+      "type": "link"
+    },
+    {
+      "url": "https://code.jquery.com/jquery-1.9.1.min.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/checkouts/internal/preloads.js?locale=en-VN",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/theme-hot-reload/theme-hot-reload.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/preview-bar/preview-bar-modules.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/bootstrap.min.css?v=5904063945533469981718185415",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/vendor.css?v=144115580319894820031718185445",
+      "type": "css"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/loader.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.2.min.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-header-campar.css?v=97110590380064728661718185416",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-header-topbar.css?v=26551061892479218781718347756",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/logo-white.png?crop=center&height=120&v=1718249922&width=400",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/logo.png?crop=center&height=120&v=1718249967&width=400",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image10-10_jpg_600x260.webp?v=1718184685",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-7-7_jpg_600x260.webp?v=1718184653",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-slideshow.css?v=123521761478699167641718589117",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-two-banner.css?v=178691545484982404991718766422",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-title.css?v=130163080025538666841718185416",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-collection-image.css?v=65792867339164639311718607640",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-banner.css?v=2837482726836258611718607790",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-background-image.css?v=145967591675398465271718185416",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-product-tab.css?v=106080525438298271421719218241",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-three-banner.css?v=31451211980630163261719211905",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-product-list.css?v=92444737820634319641718765162",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-single-banner.css?v=32896285502466136041718765920",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-brands.css?v=6482166390643252411720498097",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1_c3c8370c-dfb0-46d8-af5e-a6f479c51b08.webp?v=1718696907",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4.png?v=1718696907",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3.png?v=1718696907",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-newsletter.css?v=85263868474532697281718701101",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5_87622cff-72d8-4abc-b755-76e0be574f30.webp?v=1718696907",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/paymet-1.png?v=1718705564",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/newslerter.webp?v=1719030112",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/leave.jpg?v=1719030145",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/storefront/assets/themes_support/shopify_common-5f594365.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/services/javascripts/countries.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/lazysizes.min.js?v=155223123402716617051718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/handlebars.min.js?v=138877332198734301221718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/jquery-3.5.1.min.js?v=133494139889153862371718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/debounce.js?v=5033040480030455491718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/enquire.min.js?v=175074019974097343571718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/vendor.js?v=31676775582020166781718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/jquery.countdown.js?v=25116829115458596121718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/slick.js?v=139353239682078030701718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/lodash.min.js?v=56575932633661814481718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/velocity.min.js?v=182066083050877195141718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/image.zoom.js?v=110610189759291965851718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/wpbingo.js?v=95701583370211593091729476912",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/facets.js?v=94003067201930352641718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/predictive-search.js?v=117476771912355439011718328686",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/currencies.js?v=99938977741697848151718185416",
+      "type": "script"
+    },
+    {
+      "url": "https://ajax.aspnetcdn.com/ajax/jquery.templates/beta1/jquery.tmpl.min.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/services/javascripts/currencies.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0194/1736/6592/t/1/assets/booster-page-speed-optimizer.js?23",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/storefront/standard-actions.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/.well-known/shopify/monorail/unstable/produce_batch",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/wpm/b517eed15w99d63b05pbbd1414fm5ce255ddm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.init-shop-cart-sync_Dt6WMeGn.en.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.document_DMcRsBXN.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.window_CAbVMZox.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.init_D9SOv4ZB.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.networkErrorMessages_Du380vAr.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.register_CXRE7NDV.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/client.shop-cart-sync_AbckRc55.en.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.defineInitFunction_DyjeAYT_.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.v4_C3N_0s0v.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.casing_U_9x-Om3.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.utils_DutSSBUO.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useUserRecognitionSignal_DAMpk8wr.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.storage_n5jjEbMM.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.hooks_C1fX6yo8.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.authorize_DINGMyE5.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.useEventListener_CKWEviJ5.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.validators_BbO3UEjF.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/fontawesome-webfont.woff2?v=32207045845775034261718185416",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/icomoon.ttf?fzv6fp",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/feather.ttf?sdxovp",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/Audiowide-Regular.ttf",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1_283bd8af-c581-4ef2-a469-9135409559f2.webp?v=1718610476",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2_dd93b470-eede-40df-841c-2d0747e36d3c.webp?v=1718693524",
+      "type": "css"
+    },
+    {
+      "url": "https://otlp-http-production.shopifysvc.com/v1/metrics",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-2_f2f2bc21-b697-4994-99e7-1db3fcce86f0.webp?v=1718355809",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1.webp?v=1718595204",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2.webp?v=1718595203",
+      "type": "img"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/preview-bar/index.html",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/api/collect",
+      "type": "fetch"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_v3_base.css",
+      "type": "link"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_base.js",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_common.js",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_main.js",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_form.js",
+      "type": "link"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_v3_form.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-shopify-app-pixel@0540/sandbox/worker.modern.js",
+      "type": "other"
+    },
+    {
+      "url": "https://otlp-http-production.shopifysvc.com/v1/logs",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/consent-tracking-api/v0.1/consent-tracking-api.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/web-pixel-1014268040@8acc938b1a30dc7624e304493ca567d7/sandbox/worker.modern.js",
+      "type": "other"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-f2c7e115.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3_6c770cda-bdba-4f68-a5e8-4b0dc542e38f_720x.webp?v=1718610081",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4_006374db-6e6a-41db-921a-eb7184d85d45_720x.webp?v=1718610081",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cart.js",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/wpbingo.ttf?fzv6fp",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5.webp?v=1718606826",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6.webp?v=1718606827",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1_fc0d381f-ea79-4943-bb9a-f6368c16ba65.webp?v=1718606827",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2_375b868d-9189-4474-be8b-988cb958ff86.webp?v=1718606826",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3.webp?v=1718606826",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4.webp?v=1718606826",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/polyfills.C0213e3O.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/app.BsXHB9j5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/630ba094.BI8FOpej.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4509beb0.CxGJejhT.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.rJ0kfcyN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f025431a.XKyaHtl9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.Cvj7qDui.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.BgCj7sOf.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/918d9927.s14laqSv.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.Qni62S3Z.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.MIHqsjKu.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.LIk2CBjq.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.BWw-ELN5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7b7b3c8.DVorlWda.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/80fdeeb3.k3DCEb04.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c365963c.CsHOdHVW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fb3b4968.BrhMiBKI.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.DriBC8b-.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.BLijNLuN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.C9F0ggXI.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.BoZm5Qtt.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7._pX6El2O.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4d1f87e8.eDGgfjjy.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7145afb9.BrGHQ0Kc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.Du70KAOc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/07aa1900.BJYq0K_G.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/915cbc28.D6mMYJUD.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/73d07590.B8F5yRdE.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2_180x.jpg?v=1720602968",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.Cp-ifo5r.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.CvaePpPW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.BaWMuCd6.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/490c41db.DwDBHK6j.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.CEtV8_Nd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.BLIVIiJ2.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.BndY9NUY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/363db79f.BhOIKT6l.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.DismKSIA.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4_180x.jpg?v=1720602968",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a575d099.BGzn6yKf.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.CYsQxVKX.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.ZBdfiDS1.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a250d38b.DRvYi6VM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d9501cea.DRJ0nyyN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f528c955.C1nG2Ifh.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8_180x.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/shop1.webp?v=1719027970",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5b789191.Co208BnK.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e.BoyH9VAU.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f21744ee.p_jju-Xt.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c6d88550.DHXvd7xh.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9.hFrMy5an.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2a806362.CpNneey0.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/98c8981c.DYaHf-SI.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd.Wgm4DP9s.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40.BQF7DYrQ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/shop2.webp?v=1719027971",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1_ecd4c2f1-6e0d-403b-9ae0-fe0d47a9fd92.webp?v=1718355809",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4.D93l9h4t.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.DIxqo44r.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.DTOBhvfh.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-2_360x.webp?v=1718176793",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6_f4439a09-109a-47a4-be94-a933f2415f67_720x.webp?v=1718686552",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7_720x.webp?v=1718686551",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8_720x.webp?v=1718686551",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.D1CVdGCV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.B-IgYnY9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c50e6a56.DV8F48VL.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6d436bae.BvTY8Nvx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8.CaKPUvU4.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/249a53d0.Q-7hYSLK.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0d2135f6.D0GxcmlR.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0.BUSUzDC-.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55.rTThKROp.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5.B_SapHLm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7.aoOmVPeL.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8896652d.BFsN_4ss.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f2281215.Das3E-Io.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.yy0_4NKO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/29918b28.LdpWpAnd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997.Dv-m2p0I.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9_720x.webp?v=1718693519",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6c8a0fad.g5uPqKKw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d6effa8d.BkZtltZG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d044a39a.Da7_Vxtz.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1a76187d.s25r_akY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3.BA5yhdl2.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b.qm-B3ypF.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea.D-7KYA4p.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/55432860.NtLEPP6w.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c1ce8725.Ccr45YtO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.y9bjlQKG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.D6Njw5Bn.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8b5415ac.DcPrPDqW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/182c4855.CwTmwFfS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2e5cc14a.GkUCTYxm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.C3bTXPFO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.BWpcQex7.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/97d62018.Fu2vbmjQ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.C0mPfjKN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CmnEq_Cl.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.Dx7Q6zHw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.V76zVMF8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.0P1MT6FF.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.SKNJfqZN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.DybHygYY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.CVmR81A8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9c9e73e7.BhFG_Oow.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/86db182a.DnF6rz5I.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6176fa1a.CE2TYTPX.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a.BUSXPokN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/91c17e55.CytR8ZBL.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/25e11426.wJBjSnHv.js",
+      "type": "link"
+    },
+    {
+      "url": "https://tracking.aws.judge.me/widgets/track_bulk_events?_events_count=2",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/53a8b91e.BjPD3yfO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/35c13dac.BTqhyCrU.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7da17407.ChHS3wfd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0a48db91.Ch6wNhHw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a.Dg9F9zoJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958.D7GuTV-U.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/40cde38a.DPctDu30.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/13790aaa.XhGDbTAm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/be31ec15.Bxa_6xUq.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb.42tvwPLP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71.BG__PEFJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291.OedYLa05.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/74ccacdb.5I__Y-xW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.Df8wkpGP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.Dpt6IxKP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e.BIX1-drJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6.DVxgO_JJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4582eeb2.CKM6jlnn.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/62307d0c.B3ZAJP1d.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e.CwsuAepJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded.CT5mSBOQ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36.D-51s9nP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5.Bd88yCpS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7f8a587d.DFTLu3l2.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1cb27d03.BahUWRvh.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/40012fcf.DazjjgfB.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff.BDIdCuSl.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92.C6FXAHxG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a.CiyD3pAM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8.BcAiIPXS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/254e9edd.CUuApewc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e.3vyVr98G.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d4079a22.CVdgSnBD.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/45edf88e.D3SVbaL8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0512e2bd.D1bcRtA5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0.BiwNF3XE.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/78002b29.BMh8vrjK.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98.41GpOaUc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/14709e78.BoSkir0d.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.CqtbnqbO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/074d27c1.DY-aiZZu.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a551890f.DwIxKius.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983.BRMZf2KG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/590e633d.Bqd71iCI.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/224e397c.CLhEcw-v.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/26e51916.D4io3QVV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fe498f88.CrPQrWf1.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7127e4db.CJ62TU_L.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7edc8754.CISl3UnZ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6582283d.DQzFaTem.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08.DL_yUy5u.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d089c142.DVqE6QpL.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/54413ead.DOi5SlVG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a2c8ca02.CEPwV_l_.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/82f905aa.Bs6yreLx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c77c3960.tcpL8_Yq.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/12d35d17.BKPh7OxP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/de6d4883.QBcu5-c3.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2d25eac9.Bm5DseEd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4c3a5c30.4TeLE8y-.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2.jpg?v=1720602968",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/49893b31.I1Q16-3l.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4.jpg?v=1720602968",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5.jpg?v=1720602969",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4aa74762.CvcSc4tP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9_900x.webp?v=1718693519",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e5cf08af.CXFmJQ17.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0.B8rP9ma8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/93d3a154.ZnvOoTRT.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/10824713.enmKy-LG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/da69fe35.BqCPI6vT.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/94613112.C6Za2uE7.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82.Bo-1ytfN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6bd51c82.n_wlsa6P.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/367a7e5f.z-Pus_zw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d.Dmb-8ROc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3e956001.B34vrw6z.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7c6f474a.ZtxY7SSc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/34ff974f.BuX50eUO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f7f2bfdf.DC4Oojor.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d.C9RzhEtm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1051d037.BTpIZz9e.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e.ClYuVjgU.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd.McLdhmWJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a.Bd8TkUyy.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b605bba.4goPClBV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd.jTKG5iZP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba.DmQ2-EP6.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b77f49a.ByHn3inP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/41038fc5.CRoEoEJU.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/57e3d027.BbjLBeXS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c3d73973.C58P8434.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0bdb43b1.BxkAhq1G.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fd01fd5e.E7lRF25U.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4431ba3a.wV8qWVWb.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a61e9f4b.DG-aPLCx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6dfa50e9.BAaHK_gV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/94ff2037.CdhmSMWF.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0ca10b31.XyRMwYot.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/695708a9.DqsxnE9y.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a8750b4e.CAafH8dx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/38c09b51.B4XzdZ28.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3c7ea602.Bryrz-af.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8b1d1f25.C-YKwihy.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/29f732fe.BYc-3qO9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/426167c0.CL_VudSV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6997b77a.lfKeX8Bx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/49758c58.BiIXnE5f.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/729daf6a.BY-S-Whp.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox.DUw8dy8v.worker.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/sandbox-2025-07.DlYTF9X3.worker.js",
+      "type": "link"
+    },
+    {
+      "url": "https://extensions.shopifycdn.com/shopifycloud/checkout-web/assets/c1/polyfills-entry-modern.7wrPjz6H.worker.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/app.CVDrLKOp.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/deferred-boot.K_9-vRCB.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/OnePage.CpoeqtYo.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/621ec27e44.BsmfALXj.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3ca6d11249.An2hrnXV.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/480ed6a686.yJ74SdcD.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/ace2d70140x995b8dc6.BJlIorYK.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/0f26590637xccd7bc85.CW2HhXMu.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49ax0e0212c9.CVl0ppZP.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3470bc2acd.CuRoM9zv.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/8a5e9ea49axb5f2b641.Du9dByaI.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/08200fc96c.CfQmRGR8.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/65db0eadda.Ct03cWNM.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2f63bf05de.DUuFvlux.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/2d44c07d2d.CiYh36Pk.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9b.B_vs66ws.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/543c67a2f0.DD2VvIdX.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/af2a763020.kivijyjU.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/f2a87b867b.DIWjDlII.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/aa0ced8047x995b8dc6.CZwDb_Yh.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91752a5c9bxbaeb52f9.DvPZalXI.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4838ee0ef3x9f0ef4a6.BYbUWK9U.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/605b2a80c9xbaeb52f9.CVS3RUF6.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/1aa01f437fx0a32cf35.Ct0EWU7n.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/91f9d982ddxb036935a.DIc3vsmn.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/502389928b.BCFwPzv6.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/16ee4be9a3.BAP73SDC.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/4eaae6b81f.DsNkrhAE.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6208d59fa8xc1eab701.CYBYqrW5.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760d.CxN7WMKV.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e07f74760dxbaeb52f9.Ce0OuwHi.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/6559bc5a39x1573b800.vTcdVGq4.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416x1c1df7f2.DhY4Bcdp.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/3895539f0cxe1c30c9c.DoEofZLg.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/e0e38a12d1xad6a7f0d.BOHFoaB6.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xad6a7f0d.xiTJZGPj.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x5982611f.BbxB_6wt.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8xc11ab847.AgN5rmRd.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/813d21aec8x9ddc2042.D-hgAUTG.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/23ada90416xad6a7f0d.B8mg74dA.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/580f53b0edxad6a7f0d.FapYWhnE.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/9c4b7551a8x1c1df7f2.0W7azVt7.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/b82905dc6ax1c1df7f2.Cyis1Thm.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/b82905dc6ax8f925fb9.FI4cUMbq.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/d60e9bbe60x1c1df7f2.btyKOfco.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/21ba7ff257.C3PdLI8r.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/737bb62678x6347b32e.CRHDpEbE.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/21ba7ff257xdf1e779b.DGp0tFbG.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/21ba7ff257xccd7bc85.CqnT93CB.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/assets/21ba7ff257x8d382f2f.C0qMELBD.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-collection.css?v=12827827600428245381729476860",
+      "type": "link"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/all",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/bg-breadcrumb_jpg.webp?crop=center&height=97&v=1718873901&width=1920",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/banner-shop_jpg.webp?v=1718872442",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-3_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/.well-known/shopify/fec/produce",
+      "type": "beacon"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-1_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/1_180x.webp?v=1718874483",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/2_180x.webp?v=1718874493",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/4_180x.webp?v=1718874531",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/3_180x.webp?v=1718874504",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/5_180x.webp?v=1718874581",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/6_180x.webp?v=1718874610",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/1.webp?v=1718874483",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/2.webp?v=1718874493",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/4.webp?v=1718874531",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/6.webp?v=1718874610",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/5.webp?v=1718874581",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/collections/3.webp?v=1718874504",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/photoswipe.css?v=39429184012953060561718185417",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-product.css?v=33485824474076259361729071289",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-3_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-3.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-3_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/recent-product.min.js?v=177202654099872580831718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/360imagerotate.js?v=95443770083123771981718185415",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/photoswipe.min.js?v=177357196404971690221718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/photoswipe-ui-default.min.js?v=97623706128145982451718185417",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/60ml-vape-juice",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/icon-zoom.svg?v=26778570659007922901718185416",
+      "type": "css"
+    },
+    {
+      "url": "https://error-analytics-sessions-production.shopifysvc.com/observeonly",
+      "type": "fetch"
+    },
+    {
+      "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+      "type": "fetch"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_v3_main.css",
+      "type": "link"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_write_review_modal.js",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_media.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/Variable-Color.webp?crop=center&height=30&v=1718875531&width=432",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42590359715976/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199496302728&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-2.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://tracking.aws.judge.me/widgets/track_bulk_events?_events_count=1",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/smok-nord-coils",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-3_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-4_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-3.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-4.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://public-images.judge.me/judgeme/logos/verified-checkmark.svg",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561583022216/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199482736776&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/60ml-vape-juice?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/disposable-sub-ohm-tank",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561624572040/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199501545608&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-nord-coils?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/18-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-2_360x.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-3_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-3.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/pop-extra-strawberry",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42590229921928/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199476248712&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/disposable-sub-ohm-tank?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/7-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/smok-novo-cartridge",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561589280904/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199486046344&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/pop-extra-strawberry?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/10-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/chunk.reportAssetMetrics_qq_Zbb4f.esm.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/preview_images/f2ba02c616d24a408b2bc9244413915a.thumbnail.0000000000_770x770.jpg?v=1720511245",
+      "type": "video"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/preview_images/f2ba02c616d24a408b2bc9244413915a.thumbnail.0000000000.jpg?v=1720511245&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/aspire-nautilus-prime-rba-head",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/videos/c/vp/f2ba02c616d24a408b2bc9244413915a/f2ba02c616d24a408b2bc9244413915a.HD-720p-3.0Mbps-31440701.mp4?v=0",
+      "type": "video"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561620607112/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/shopify-plyr/v1.1/shopify-plyr.en.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shopify-plyr/v1.0/shopify-plyr.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199498334344&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-novo-cartridge?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/shopify-plyr/v1.1/shopify-plyr.svg",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/preview_images/3d.jpg?v=1720514985&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/3-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/mi-pod-starter-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/model-viewer/v1.12/model-viewer.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/model-viewer/v1.12/vendors~mv.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561643970696/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/shopify-xr-js/v1.0/shopify-xr.en.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/model-viewer-ui/v1.0/model-viewer-ui.en.js",
+      "type": "script"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/model-viewer-ui/assets/v1.0/model-viewer-ui.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199433289864&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/aspire-nautilus-prime-rba-head?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://cdn.shopify.com/shopifycloud/model-viewer-ui/assets/v1.0/sprites.svg",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://d2wy8f7a9ursnm.cloudfront.net/v5/bugsnag.min.js",
+      "type": "script"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/preview_images/3d_770x770.jpg?v=1720514985",
+      "type": "css"
+    },
+    {
+      "url": "https://sessions.bugsnag.com/",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-1.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-3.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-2.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-4.webp?v=1718176784",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-5.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-6.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-7.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-9.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-8.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-10.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-11.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-12.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-14.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-15.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-13.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-18.webp?v=1718176789",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-17.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-16.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-20.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-19.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/menthol-e-cigarette-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561066139784/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199337017480&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/mi-pod-starter-kit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/22-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/geekvape-obelisk-pod-cartridge",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561628831880/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199505051784&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/menthol-e-cigarette-kit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/23-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/100ml-nic-salt-juice",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561603207304/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199491616904&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/geekvape-obelisk-pod-cartridge?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/dry-tobacco-30ml",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561625391240/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199502463112&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/100ml-nic-salt-juice?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-1.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/12-2.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/aio-vape-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/14-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561639383176/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199497678984&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/dry-tobacco-30ml?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/19-1.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/cool-melon-30ml-nic",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561641218184/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199500923016&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/aio-vape-kit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/17-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-blog.css?v=87861843212806236041720666168",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-3-3_jpg_180x.webp?v=1718184557",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-2-2_jpg_180x.webp?v=1718184537",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-3-3_jpg_1080x.webp?v=1718184557",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image1-1_jpg_180x.webp?v=1718184502",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-2-2_jpg_1080x.webp?v=1718184537",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image1-1_jpg_1080x.webp?v=1718184502",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-3-3_jpg_900x.webp?v=1718184557",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/kitchen-inspired-on-japanese",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-3-3_jpg.webp?v=1718184557",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/aenean-commodo-ligula-eget-dolor",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image10-10_jpg.webp?v=1718184685",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-7-7_jpg_180x.webp?v=1718184653",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-7-7_jpg_1080x.webp?v=1718184653",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/sed-mollis-eros-et-ultrices-tempus",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-7-7_jpg.webp?v=1718184653",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/pages/about-us",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-about-single-banner.css?v=180796420099067755351719197141",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-about-policy.css?v=72410238433819834541719046027",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-ourteam.css?v=138413178573084099601719041111",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/delivery_184dab36-5e02-40cf-97fd-2691231f2d60.svg?v=1719044654",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/credit-card_360a432a-0143-413f-8621-b73fe34c6278.svg?v=1719044654",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/return_96f54669-3615-4bbb-89ab-992ade72f9e8.svg?v=1719044654",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/headphones_34c5794e-c3af-40b3-89cf-92e637f311bf.svg?v=1719044654",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-about-testimonials.css?v=17219949524014188121719197653",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/2_29829aaa-b0bd-42fe-8293-c4e6fe09e0f7.webp?v=1718696907",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-about-newsletter.css?v=157741874714884957391719201103",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/bg-breadcrumb_jpg.webp?v=1718873901",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/bg-ourteam.webp?v=1719040951",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-about.webp?v=1719031100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/ourteam-1-1_jpg.webp?v=1719039762",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/ourteam-2-1_jpg.webp?v=1719039762",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/ourteam-3_jpg.webp?v=1719039762",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/banner-test.webp?v=1719048247",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/test-4.webp?v=1719193790",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/tes-1_jpg_180x.webp?v=1719193790",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/tes-2_jpg_180x.webp?v=1719193790",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/tes-3-1_jpg_180x.webp?v=1719193790",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/pages/contact",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-section-contact.css?v=3989427828067826881719201157",
+      "type": "link"
+    },
+    {
+      "url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50470.02982618993!2d-122.47879940876057!3d37.75776068857222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20California%2C%20Hoa%20K%E1%BB%B3!5e0!3m2!1svi!2s!4v1690774797695!5m2!1svi!2s",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/pages/faqs",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/pages/faqs2",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/pages/wishlist",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/404",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_2.webp?crop=center&height=900&v=1718858468&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_1.webp?crop=center&height=900&v=1718858434&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_4.webp?crop=center&height=900&v=1718858391&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_3.webp?crop=center&height=900&v=1718858355&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_6.webp?crop=center&height=900&v=1718858278&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/t/2/assets/css-cart-page.css?v=65463626385157571251718251104",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/cart",
+      "type": "iframe"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRyS7m.woff2",
+      "type": "css"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/best-vapes",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1_180x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/9-1_180x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/clearance",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vape-mods",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vape-pods",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vape-coils",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vaping-tanks",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/all-product",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vendors?q=Joyetech",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vendors?q=Aspire",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/smok-rpm-2",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-2_1080x1080.webp?v=1718176793",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-2.webp?v=1718176793&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561596457096/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199488798856&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/cool-melon-30ml-nic?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/11-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vendors?q=Eleaf",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vendors?q=Vaporesso",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-3_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-3.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/renova-zero",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561578991752/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199481000072&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/smok-rpm-2?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/8-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vendors?q=Smok",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-1_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-2_360x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/njoy-ace-device",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561523908744/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199465599112&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/renova-zero?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/6-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://tracking.aws.judge.me/widgets/track_bulk_events?_events_count=3",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/nautilus-aio-coils",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-3_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-2_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-2.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-3.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561498906760/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199458652296&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/njoy-ace-device?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/5-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/myblu-device-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://cdn.shopify.com/extensions/01a25180-b9bd-77a2-ae40-64f380da819b/judgeme-893/assets/widget_v3_media.css",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561478033544/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199450656904&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/nautilus-aio-coils?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/4-1.webp?v=1718176782&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/e-liquid",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/shop-coils",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/shop-e-liquids",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/shop-tanks",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/shop-vap-kits",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/vape-kits",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/myblu-device-kit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/13-3.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/ciro-power-unit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-1_1080x1080.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-1.webp?v=1718176782&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/16-1_180x120.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561621131400/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199498924168&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-1.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/15-2.webp?v=1718176782",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/ciro-power-unit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/e-liquid-included",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561627062408/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199503380616&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/all?page=2",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/all?page=3",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/frontpage",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/juul-battery-and-charger-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42560980451464/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199321256072&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/e-liquid-included?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/1-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-1.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/20-2_900x.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/juul-battery-and-charger-kit?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/for-smok-nord-2",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42561628012680/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199504298120&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/21-1.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-4-4_jpg_180x.webp?v=1718184583",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-4-4_jpg_1080x.webp?v=1718184583",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-4-4_jpg_900x.webp?v=1718184583",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-6-6_jpg_180x.webp?v=1718184626",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-6-6_jpg_1080x.webp?v=1718184626",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image11-11_jpg_180x.webp?v=1718184853",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image11-11_jpg_1080x.webp?v=1718184853",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/a-beautiful-sunday-morning",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-2-2_jpg.webp?v=1718184537",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/traveling-solo-is-awesome",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image1-1_jpg.webp?v=1718184502",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/2024",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/mimimal",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/simple",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/fashion/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image10-10_jpg_180x.webp?v=1718184685",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image10-10_jpg_1080x.webp?v=1718184685",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/tagged/simple",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/news/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_5.webp?crop=center&height=900&v=1718858313&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_8.webp?crop=center&height=900&v=1718858178&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/2024",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/mimimal",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/simple",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_7.webp?crop=center&height=900&v=1718858239&width=1440",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/mobile-app-design",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_1_540x.webp?v=1718858434",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_4_540x.webp?v=1718858391",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_3_540x.webp?v=1718858355",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_6_540x.webp?v=1718858278",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_6_720x.webp?v=1718858278",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_1_720x.webp?v=1718858434",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_3_720x.webp?v=1718858355",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/card-mockup-design",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_4_720x.webp?v=1718858391",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_2_540x.webp?v=1718858468",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Untitled-1Artboard_2_720x.webp?v=1718858468",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/wine-gift-box-every-day",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/music-event-2022",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/redesgin-concept",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/organic-drinking-water-for-you",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/best-vapes/products/smok-novo-cartridge",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/products/for-smok-nord-2?view=content",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/best-vapes/products/menthol-e-cigarette-kit",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/best-vapes/products/dry-tobacco-30ml",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-1_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-2_1080x1080.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-1.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-2.webp?v=1718176781&width=150",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-1_180x120.webp?v=1718176781",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/products/strawberry-by-juice",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/variants/42563710288008/?section_id=pickup-availability",
+      "type": "fetch"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/recommendations/products?section_id=product-recommendations&product_id=8199507378312&limit=6",
+      "type": "xmlhttprequest"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/files/24-2.webp?v=1718176781&width=100",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/collections/frontpage?page=2",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/lorem-ipsum-dolor-sit-amet-enim",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-4-4_jpg.webp?v=1718184583",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/tagged/2024",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/tagged/simple",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/app.Dka2HsXP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6a2fc6d6.BKmrrgqI.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.ZejsMKE9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/164ad2e3.gxlkFP1q.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/918d9927.C5DBleNx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7bebfc62.BkBYrFM-.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d7e1a0c4.B-NlcMCy.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e537bcbb.DG9pTVDK.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/061e3c3e.CIzZVyIM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/80fdeeb3.C_vLSCuO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7d6bf786.bFNFElb7.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6b0dea54.CacOFOzW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/586c71dd.BU86mhjs.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fed1e52e.D968xTti.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6b3955c7.DZU_mfZv.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4a7d7708.BaYD3ckb.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3a3c5f30.CnU0_Fnd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/b46ac9a7.D0DykvCt.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a6c9c81d.d5XzyAdj.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/490c41db.Cz-_oP9t.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/842fe2e7.D88_DBck.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/01bc95fe.DIwkTPfz.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/88e607f9.X6e0spr9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/363db79f.DXERRAhW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3ecede2a.BmZkTJU2.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a575d099.DOaJ16r7.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a64c2725.QpxR6phZ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ed5f0b66.QCkUQEFP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a250d38b.Dc782QU8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d9501cea.FFagQjUF.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f528c955.xiiH_F6f.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5b789191.xwR5-z4Y.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7a0145e.D15M4oSw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f21744ee.-eihRr4k.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c6d88550.BiYz2z0G.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4e558fa9.1RI4nK5N.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2a806362.OoaQmLUC.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a79e3ecd.BHKc-R-9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0bee5d40.CLo7bMT5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7daa8b4.Bh2Jfqit.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/12ae8bba.Cxu8UWK0.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3ac99be0.aSJDCRG9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7edfee1d.CVYbSU5o.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5f07060a.BFFQOqXA.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6d436bae.C9mCtGCY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9eae74e8.Cb4JvL7_.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/249a53d0.DGKPWg3k.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b5957c0.DGYX25oo.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7d18ed55.CdnGIBjf.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6a8181a5.b4XYbFns.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3eedc7e7.Dodzs_8K.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8896652d.BfLEK5VR.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f2281215.CrbMVUdT.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4d6edd3b.C-uYT6OG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/3e3e2997.DgRwab8x.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d044a39a.BYVtwdvJ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1a76187d.nNvafry5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6d4811f3.C06RL-Bb.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c7be5a6b.CZ4ghKVe.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/2561c8ea.CAsDRIGr.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/55432860.D6wLuT0p.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1fe7ac5c.iO073-dV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/b3ce6b59.BHvHGRCn.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8b5415ac.CfAjl7Uc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/182c4855.Cq7qFOE1.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7cff86a6.BgpuxeLe.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/aa026cd4.CNZezxX5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/97d62018.CNZ5HSIH.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5bf177e7.DRakhu7m.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ee4d5c67.CHtWEG0C.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f3089cd3.9hZtQBxg.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e2681aa3.0MfAZ_HU.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7ab05b70.Cz0VuW2E.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4c5b1c9e.BMNYMUXP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a541bc81.DyV8B_2k.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d8e10ddd.DlUNr3vx.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9c9e73e7.B5noVR9o.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/86db182a.DCQ-nux3.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6176fa1a.C3O8mQxM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1ceca16a.C6DNKutG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/91c17e55.BQyyRUn0.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/25e11426.D6GuwWlL.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/53a8b91e.CfsKM4S5.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0a48db91.B1YxemDH.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/life-style/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/mauris-ipsum-aliquam-libero",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image-6-6_jpg.webp?v=1718184626",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/tagged/mimimal",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/tagged/simple",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/5ff3d22a.BSJVn2O6.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/bbe16958.D1-T9OFO.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/40cde38a.DbPpz3aq.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/be31ec15.CX9sGcue.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7f252cb.yzFAdBAm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/17db3e71.Ccs3kiTt.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/f0b3b291.Bxr2zvkP.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e7ae9e74.64nd3VOm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/abe8b5f7.d1YVg9-C.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a222330e.BuF-309W.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/91e796b6.DgswjySi.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4582eeb2.Bgawqy2H.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/62307d0c.BBA_6j-A.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/72fde58e.BYd5d8LX.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8cad6ded.BPCiIkOq.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/e6a05f36.Cvgi1uii.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/8e6bd8e5.DjCoE14z.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7f8a587d.BETb110B.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/1cb27d03.Cn-sjI6b.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7aefefff.BO79Z4Pg.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/ddcccf92.iRn0QJ7t.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/30a07f0a.CofGJe77.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/496f2aa8.DDMBmQi8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/254e9edd.Bfi-_1jd.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d6267e8e.DVWLzWOZ.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d4079a22.oS3SpoT0.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/45edf88e.BIhZJ9-g.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7512c8b0.BhAPSNjn.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/78002b29.udQXXhVY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/87b7ed98.Bn6uXdnM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/14709e78.Dr1j28G_.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7061a6e6.DaUV67ck.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/074d27c1.A09nm-t8.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a551890f.5p9gv-VT.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4e1c6983.DXHl1G4D.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/224e397c.B5W3_IYV.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/26e51916.ww778kiG.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fe498f88.Vos-wAdi.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6582283d.CwqzmR38.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/85d3bf08.DOg-q-cY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d089c142.Bez4wSqh.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/54413ead.D_gO0cou.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c77c3960.C3sCCLOC.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/12d35d17.CWviTBiN.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/de6d4883.C-fPqO0m.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/49893b31.CrV2ThKY.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4aa74762.gt1gMPcS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a7965ea0.CYg1401F.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/93d3a154.D7hPSyat.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/10824713.DD22fs0f.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/da69fe35.DAjDslvc.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/94613112.hwnf0mf6.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d40a6c82.CzbdKkq_.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/028d9e2d.ClJlGocH.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/34ff974f.BhUvOWDW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/9d92bc1d.DHwOqLzj.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/d6e3484e.BYLH0ddg.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/7b7cb3dd.DGifFDEe.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c1f7b20a.CyjeCzwS.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b605bba.Bfl50NGn.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fa65aabd.2UK4TYlm.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/02b7bfba.BPG_NgPw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4b77f49a.D2182HTt.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/41038fc5.CgDQVMiu.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/57e3d027.ixlBW9EW.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/c3d73973.B0fsolY9.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0bdb43b1.CFSDh061.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/fd01fd5e.7PJwHxCM.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/4431ba3a.CwxmRD8Y.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a61e9f4b.C-_MvjDw.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/6dfa50e9.r2ExK7Ea.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/94ff2037.BHObyTm4.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/0ca10b31.BwA0yNuF.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/695708a9.BFt0zqEk.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shopifycloud/checkout-web/assets/c1/a8750b4e.tnhOnf8W.js",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/shorts/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear/parallel-vs-series-mechanical-mods",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image11-11_jpg.webp?v=1718184853",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/cdn/shop/articles/Image11-11_jpg_900x.webp?v=1718184853",
+      "type": "img"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear/tagged/hot",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear/tagged/mimimal",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear/tagged/sport",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/blogs/swimwear/parallel-vs-series-mechanical-mods",
+      "type": "link"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/swimwear/tagged/trend",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/books-that-open-knowledge",
+      "type": "iframe"
+    },
+    {
+      "url": "https://wpbingo-vapier.myshopify.com/web-pixels@517eed15w99d63b05pbbd1414fm5ce255dd/custom/web-pixel-shopify-custom-pixel@0540/sandbox/modern/blogs/portfolio/web-design-development",
+      "type": "iframe"
+    }
+  ]
+}

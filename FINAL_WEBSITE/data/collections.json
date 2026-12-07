@@ -1,0 +1,39 @@
+{
+  "collections": [
+    {
+      "handle": "all",
+      "title": "All Products",
+      "description": "Browse our complete range of vaping devices, e-liquids, coils and accessories.",
+      "image": "../assets/images/bg-breadcrumb.webp",
+      "products": ["prod-001","prod-002","prod-003","prod-004","prod-005","prod-006","prod-007","prod-008","prod-009","prod-010","prod-011","prod-012"]
+    },
+    {
+      "handle": "best-vapes",
+      "title": "Best Vapes",
+      "description": "Our highest-rated and best-selling vaping products.",
+      "image": "../assets/images/bg-breadcrumb.webp",
+      "products": ["prod-001","prod-004","prod-006","prod-012"]
+    },
+    {
+      "handle": "vape-pods",
+      "title": "Vape Pods",
+      "description": "Compact, convenient pod systems for effortless vaping.",
+      "image": "../assets/images/bg-breadcrumb.webp",
+      "products": ["prod-001","prod-007","prod-008","prod-010","prod-012"]
+    },
+    {
+      "handle": "vape-coils",
+      "title": "Vape Coils",
+      "description": "Replacement coils for all major devices and brands.",
+      "image": "../assets/images/bg-breadcrumb.webp",
+      "products": ["prod-009","prod-011"]
+    },
+    {
+      "handle": "clearance",
+      "title": "Clearance",
+      "description": "Great deals on selected lines — while stocks last.",
+      "image": "../assets/images/bg-breadcrumb.webp",
+      "products": ["prod-002","prod-005"]
+    }
+  ]
+}

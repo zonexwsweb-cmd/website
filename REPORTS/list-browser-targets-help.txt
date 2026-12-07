@@ -1,0 +1,27 @@
+rea list-browser-targets ΓÇö List page targets from a selected loopback CDP browser, optionally filtered by origin
+
+Usage: rea list-browser-targets <endpoint> [options]
+
+Arguments:
+  endpoint  Literal loopback CDP endpoint: http://127.0.0.1:PORT, or ws://127.0.0.1:PORT/devtools/browser/ID.
+
+Options:
+  --allowed-origins <array>       Optional exact-origin filter
+  --discovery-timeout-ms <value>  Loopback CDP HTTP discovery per-response deadline and browser-socket handshake plus discovery (Browser.getVersion, Target.getTargets) deadline in milliseconds (default 10000). Omitted means 10000 and applies on the next call. Separate from command_timeout_ms, the caller observation window, and the 5000 ms cleanup grace. Does not raise the fixed HTTP discovery document or WebSocket protocol byte budgets, which have no runtime override.
+
+Custom Global Options:
+  --timings  Write measured command timing to stderr.
+
+Global Options:
+  --columns <fields>                          Comma-separated row fields for --format csv or tsv, in output order
+  --filter-output <keys>                      Filter output by key paths (e.g. foo,bar.baz,a[0,3])
+  --format <toon|json|yaml|md|jsonl|csv|tsv>  Output format
+  --full-output                               Show full output envelope
+  --help                                      Show help
+  --json                                      Shorthand for --format json
+  --llms, --llms-full                         Print LLM-readable manifest
+  --no-retain                                 Write no over-budget result to the retained-Evidence cache
+  --schema                                    Show JSON Schema for command
+  --token-count                               Print token count of output (instead of output)
+  --token-limit <n>                           Limit output to n tokens
+  --token-offset <n>                          Skip first n tokens of output

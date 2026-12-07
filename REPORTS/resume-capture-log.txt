@@ -1,0 +1,48 @@
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/strawberry-by-juice?preview_theme_id=133489787016
+PASS: products-strawberry-by-juice-f695198956 | Completed: 101 | Remaining: 20
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/frontpage?page=2&preview_theme_id=133489787016
+PASS: collections-frontpage-2e17356561 | Completed: 102 | Remaining: 19
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/lorem-ipsum-dolor-sit-amet-enim?preview_theme_id=133489787016
+PASS: blogs-life-style-lorem-ipsum-dolor-sit-amet-enim-9e6a3aabb0 | Completed: 103 | Remaining: 18
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/2024?preview_theme_id=133489787016
+PASS: blogs-life-style-tagged-2024-df50e8285e | Completed: 104 | Remaining: 17
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-life-style-tagged-hot-2a931ed21e | Completed: 105 | Remaining: 16
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/simple?preview_theme_id=133489787016
+PASS: blogs-life-style-tagged-simple-02a491b8bd | Completed: 106 | Remaining: 15
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-life-style-tagged-sport-cd3dca1d8d | Completed: 107 | Remaining: 14
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-life-style-tagged-trend-a188aad20e | Completed: 108 | Remaining: 13
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/mauris-ipsum-aliquam-libero?preview_theme_id=133489787016
+PASS: blogs-shorts-mauris-ipsum-aliquam-libero-70c51072d8 | Completed: 109 | Remaining: 12
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-shorts-tagged-hot-f4a40b320a | Completed: 110 | Remaining: 11
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/mimimal?preview_theme_id=133489787016
+PASS: blogs-shorts-tagged-mimimal-a2a9c7ff20 | Completed: 111 | Remaining: 10
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/simple?preview_theme_id=133489787016
+PASS: blogs-shorts-tagged-simple-ec80aee5a0 | Completed: 112 | Remaining: 9
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-shorts-tagged-sport-b354725119 | Completed: 113 | Remaining: 8
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-shorts-tagged-trend-4ac079c375 | Completed: 114 | Remaining: 7
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear/parallel-vs-series-mechanical-mods?preview_theme_id=133489787016
+PASS: blogs-swimwear-parallel-vs-series-mechanical-mods-7bd85ae598 | Completed: 115 | Remaining: 6
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-swimwear-tagged-hot-6d0c5e7895 | Completed: 116 | Remaining: 5
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/mimimal?preview_theme_id=133489787016
+PASS: blogs-swimwear-tagged-mimimal-c5cc87f1eb | Completed: 117 | Remaining: 4
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-swimwear-tagged-sport-b8c9c3ee2c | Completed: 118 | Remaining: 3
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-swimwear-tagged-trend-a8cb7f7c66 | Completed: 119 | Remaining: 2
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/books-that-open-knowledge?preview_theme_id=133489787016
+PASS: blogs-portfolio-books-that-open-knowledge-247f162df3 | Completed: 120 | Remaining: 1
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/web-design-development?preview_theme_id=133489787016
+PASS: blogs-portfolio-web-design-development-5e6f1682df | Completed: 121 | Remaining: 0
+========== CRAWL REPORT ==========
+DISCOVERED: 107
+COMPLETED: 121
+FAILED: 0
+REMAINING: 0
+RESOURCE REFERENCES: 1086

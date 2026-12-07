@@ -1,0 +1,120 @@
+{
+  "announcement": "Free shipping on orders over $50 — Use code VAPE10 for 10% off your first order",
+  "primary": [
+    {
+      "label": "Home",
+      "url": "../index.html",
+      "mega": {
+        "type": "image-grid",
+        "items": [
+          { "label": "Home 1", "url": "../index.html", "image": "../assets/images/collection-1.jpg" },
+          { "label": "Home 2", "url": "../index.html", "image": "../assets/images/collection-2.jpg" },
+          { "label": "Home 3", "url": "../index.html", "image": "../assets/images/collection-3.jpg" },
+          { "label": "Home 4", "url": "../index.html", "image": "../assets/images/collection-4.jpg" }
+        ]
+      }
+    },
+    {
+      "label": "Shop",
+      "url": "collection.html",
+      "mega": {
+        "type": "columns",
+        "columns": [
+          {
+            "heading": "Devices",
+            "links": [
+              { "label": "All Products", "url": "collection.html" },
+              { "label": "Vape Kits", "url": "collection.html" },
+              { "label": "Vape Mods", "url": "collection.html" },
+              { "label": "Vape Pods", "url": "collection.html" }
+            ]
+          },
+          {
+            "heading": "Consumables",
+            "links": [
+              { "label": "E-Liquids", "url": "collection.html" },
+              { "label": "Vape Coils", "url": "collection.html" },
+              { "label": "Vaping Tanks", "url": "collection.html" },
+              { "label": "Clearance", "url": "collection.html" }
+            ]
+          },
+          {
+            "heading": "By Brand",
+            "links": [
+              { "label": "Aspire", "url": "collection.html" },
+              { "label": "Eleaf", "url": "collection.html" },
+              { "label": "Joyetech", "url": "collection.html" },
+              { "label": "Smok", "url": "collection.html" },
+              { "label": "Vaporesso", "url": "collection.html" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Products",
+      "url": "product.html",
+      "mega": null
+    },
+    {
+      "label": "Blog",
+      "url": "blog.html",
+      "mega": null
+    },
+    {
+      "label": "Pages",
+      "url": "about.html",
+      "mega": {
+        "type": "columns",
+        "columns": [
+          {
+            "heading": "Company",
+            "links": [
+              { "label": "About Us", "url": "about.html" },
+              { "label": "Contact", "url": "contact.html" },
+              { "label": "FAQ", "url": "faq.html" }
+            ]
+          },
+          {
+            "heading": "Account",
+            "links": [
+              { "label": "Wishlist", "url": "wishlist.html" },
+              { "label": "Shopping Cart", "url": "cart.html" },
+              { "label": "Search", "url": "search.html" }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "heading": "Online Help",
+        "links": [
+          { "label": "Help Portal", "url": "faq.html" },
+          { "label": "Contact Us", "url": "contact.html" },
+          { "label": "Delivery Information", "url": "faq.html" },
+          { "label": "Returns & Refunds", "url": "faq.html" }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          { "label": "About Us", "url": "about.html" },
+          { "label": "Blog", "url": "blog.html" },
+          { "label": "Privacy Policy", "url": "about.html" },
+          { "label": "Terms of Service", "url": "about.html" }
+        ]
+      },
+      {
+        "heading": "My Account",
+        "links": [
+          { "label": "My Wishlist", "url": "wishlist.html" },
+          { "label": "Shopping Cart", "url": "cart.html" },
+          { "label": "Order Tracking", "url": "contact.html" }
+        ]
+      }
+    ]
+  }
+}

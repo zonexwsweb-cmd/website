@@ -1,0 +1,31 @@
+rea observe-web-execution ΓÇö Observe precise page execution; resets counters and temporarily disables optimization
+
+Usage: rea observe-web-execution <endpoint> <targetId> [options]
+
+Arguments:
+  endpoint  Existing loopback browser CDP endpoint
+  targetId  Selected page target ID from list-browser-targets
+
+Options:
+  --allowed-origins <array>     Optional exact-origin filter
+  --command-timeout-ms <value>  CDP WebSocket handshake and per-command response deadline in milliseconds (default 20000). Omitted means 20000 and applies on the next call. deadlineExpired for a handshake or command is not the caller observation window, not the CDP discovery deadline (default 10000 ms, or discovery_timeout_ms where supported), and not the 5000 ms cleanup grace. It also bounds passive script-source collection and the inspection/source-join phase that share this deadline. Does not raise the fixed protocol, retained-event, or source byte budgets, or the cleanup grace, which have no runtime override.
+  --observation-ms <value>      Observation duration in milliseconds (default: 10000)
+  --detail <complete|summary>   Omit for complete Evidence when it fits the agent result budget (32768 compact JSON bytes by default, about 11k tokens) and its summary otherwise; complete always delivers everything; summary needs --evidence_output
+  --evidence_output <string>    Save complete Evidence as a bundle; required for summary delivery. Never overwrites.
+
+Custom Global Options:
+  --timings  Write measured command timing to stderr.
+
+Global Options:
+  --columns <fields>                          Comma-separated row fields for --format csv or tsv, in output order
+  --filter-output <keys>                      Filter output by key paths (e.g. foo,bar.baz,a[0,3])
+  --format <toon|json|yaml|md|jsonl|csv|tsv>  Output format
+  --full-output                               Show full output envelope
+  --help                                      Show help
+  --json                                      Shorthand for --format json
+  --llms, --llms-full                         Print LLM-readable manifest
+  --no-retain                                 Write no over-budget result to the retained-Evidence cache
+  --schema                                    Show JSON Schema for command
+  --token-count                               Print token count of output (instead of output)
+  --token-limit <n>                           Limit output to n tokens
+  --token-offset <n>                          Skip first n tokens of output

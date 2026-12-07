@@ -1,0 +1,206 @@
+CAPTURING: https://wpbingo-vapier.myshopify.com/?preview_theme_id=133489787016
+PASS: homepage-eb66195676 | Completed: 1 | Remaining: 46
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all?preview_theme_id=133489787016
+PASS: collections-all-cb959aec41 | Completed: 2 | Remaining: 62
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/?preview_theme_id=133489787016
+PASS: collections-all-edb6224687 | Completed: 3 | Remaining: 61
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/?preview_theme_id=133489787016
+PASS: collections-0e61c9932b | Completed: 4 | Remaining: 62
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/60ml-vape-juice?preview_theme_id=133489787016
+PASS: products-60ml-vape-juice-8c913f5c7a | Completed: 5 | Remaining: 64
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/smok-nord-coils?preview_theme_id=133489787016
+PASS: products-smok-nord-coils-9cbcc6e455 | Completed: 6 | Remaining: 63
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/disposable-sub-ohm-tank?preview_theme_id=133489787016
+PASS: products-disposable-sub-ohm-tank-ed4a902640 | Completed: 7 | Remaining: 62
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/pop-extra-strawberry?preview_theme_id=133489787016
+PASS: products-pop-extra-strawberry-a3dbd4eb3d | Completed: 8 | Remaining: 61
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/smok-novo-cartridge?preview_theme_id=133489787016
+PASS: products-smok-novo-cartridge-7ce872b085 | Completed: 9 | Remaining: 60
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/aspire-nautilus-prime-rba-head?preview_theme_id=133489787016
+PASS: products-aspire-nautilus-prime-rba-head-6af79a6247 | Completed: 10 | Remaining: 59
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/mi-pod-starter-kit?preview_theme_id=133489787016
+PASS: products-mi-pod-starter-kit-3531862d40 | Completed: 11 | Remaining: 58
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/menthol-e-cigarette-kit?preview_theme_id=133489787016
+PASS: products-menthol-e-cigarette-kit-4dd979e170 | Completed: 12 | Remaining: 57
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/geekvape-obelisk-pod-cartridge?preview_theme_id=133489787016
+PASS: products-geekvape-obelisk-pod-cartridge-818119bb2a | Completed: 13 | Remaining: 56
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/100ml-nic-salt-juice?preview_theme_id=133489787016
+PASS: products-100ml-nic-salt-juice-c59bb00039 | Completed: 14 | Remaining: 55
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/dry-tobacco-30ml?preview_theme_id=133489787016
+PASS: products-dry-tobacco-30ml-2925edcf47 | Completed: 15 | Remaining: 54
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/aio-vape-kit?preview_theme_id=133489787016
+PASS: products-aio-vape-kit-0a9dae0bbe | Completed: 16 | Remaining: 53
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/cool-melon-30ml-nic?preview_theme_id=133489787016
+PASS: products-cool-melon-30ml-nic-93b101da12 | Completed: 17 | Remaining: 52
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion?preview_theme_id=133489787016
+PASS: blogs-fashion-bd6367691b | Completed: 18 | Remaining: 62
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/kitchen-inspired-on-japanese?preview_theme_id=133489787016
+PASS: blogs-fashion-kitchen-inspired-on-japanese-4b8bda3eaa | Completed: 19 | Remaining: 61
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/aenean-commodo-ligula-eget-dolor?preview_theme_id=133489787016
+PASS: blogs-news-aenean-commodo-ligula-eget-dolor-93d5c5512e | Completed: 20 | Remaining: 64
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news?preview_theme_id=133489787016
+PASS: blogs-news-0b7f7e5bb5 | Completed: 21 | Remaining: 63
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/sed-mollis-eros-et-ultrices-tempus?preview_theme_id=133489787016
+PASS: blogs-news-sed-mollis-eros-et-ultrices-tempus-d58c9a153d | Completed: 22 | Remaining: 62
+CAPTURING: https://wpbingo-vapier.myshopify.com/pages/about-us?preview_theme_id=133489787016
+PASS: pages-about-us-5e4d1e7b0b | Completed: 23 | Remaining: 61
+CAPTURING: https://wpbingo-vapier.myshopify.com/pages/contact?preview_theme_id=133489787016
+PASS: pages-contact-6cd3912dc8 | Completed: 24 | Remaining: 60
+CAPTURING: https://wpbingo-vapier.myshopify.com/pages/faqs?preview_theme_id=133489787016
+PASS: pages-faqs-84698f803e | Completed: 25 | Remaining: 59
+CAPTURING: https://wpbingo-vapier.myshopify.com/pages/faqs2?preview_theme_id=133489787016
+PASS: pages-faqs2-0f165ac691 | Completed: 26 | Remaining: 58
+CAPTURING: https://wpbingo-vapier.myshopify.com/pages/wishlist?preview_theme_id=133489787016
+PASS: pages-wishlist-6d91446e17 | Completed: 27 | Remaining: 57
+CAPTURING: https://wpbingo-vapier.myshopify.com/404?preview_theme_id=133489787016
+PASS: 404-8c6d9e6165 | Completed: 28 | Remaining: 56
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/?preview_theme_id=133489787016
+PASS: blogs-portfolio-894c40c40e | Completed: 29 | Remaining: 68
+CAPTURING: https://wpbingo-vapier.myshopify.com/cart?preview_theme_id=133489787016
+PASS: cart-314bca3772 | Completed: 30 | Remaining: 67
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/best-vapes?preview_theme_id=133489787016
+PASS: collections-best-vapes-290e736c1a | Completed: 31 | Remaining: 71
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/clearance?preview_theme_id=133489787016
+PASS: collections-clearance-f13381274f | Completed: 32 | Remaining: 76
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vape-mods?preview_theme_id=133489787016
+PASS: collections-vape-mods-06bb2e2754 | Completed: 33 | Remaining: 75
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vape-pods?preview_theme_id=133489787016
+PASS: collections-vape-pods-59a2546bb2 | Completed: 34 | Remaining: 77
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vape-coils?preview_theme_id=133489787016
+PASS: collections-vape-coils-702dd25198 | Completed: 35 | Remaining: 76
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vaping-tanks?preview_theme_id=133489787016
+PASS: collections-vaping-tanks-2b7d12fcf8 | Completed: 36 | Remaining: 84
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all-product?preview_theme_id=133489787016
+PASS: collections-all-product-c75382a891 | Completed: 37 | Remaining: 83
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vendors?q=Joyetech&preview_theme_id=133489787016
+PASS: collections-vendors-d6e8e6d848 | Completed: 38 | Remaining: 85
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vendors?q=Aspire&preview_theme_id=133489787016
+PASS: collections-vendors-b79da6a1de | Completed: 39 | Remaining: 89
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/smok-rpm-2?preview_theme_id=133489787016
+PASS: products-smok-rpm-2-1c3bd5ae26 | Completed: 40 | Remaining: 88
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vendors?q=Eleaf&preview_theme_id=133489787016
+PASS: collections-vendors-33813fc20b | Completed: 41 | Remaining: 90
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vendors?q=Vaporesso&preview_theme_id=133489787016
+PASS: collections-vendors-cc6f524b92 | Completed: 42 | Remaining: 96
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/renova-zero?preview_theme_id=133489787016
+PASS: products-renova-zero-db8e479ed3 | Completed: 43 | Remaining: 95
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vendors?q=Smok&preview_theme_id=133489787016
+PASS: collections-vendors-49d96dd03b | Completed: 44 | Remaining: 99
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/njoy-ace-device?preview_theme_id=133489787016
+PASS: products-njoy-ace-device-ecf14dd147 | Completed: 45 | Remaining: 98
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/nautilus-aio-coils?preview_theme_id=133489787016
+PASS: products-nautilus-aio-coils-59290d53be | Completed: 46 | Remaining: 97
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/myblu-device-kit?preview_theme_id=133489787016
+PASS: products-myblu-device-kit-4dc5c8381d | Completed: 47 | Remaining: 96
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/e-liquid?preview_theme_id=133489787016
+PASS: collections-e-liquid-85feac4b5c | Completed: 48 | Remaining: 98
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/shop-coils?preview_theme_id=133489787016
+PASS: collections-shop-coils-0e2868a4c5 | Completed: 49 | Remaining: 97
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/shop-e-liquids?preview_theme_id=133489787016
+PASS: collections-shop-e-liquids-15b0a6c2fd | Completed: 50 | Remaining: 96
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/shop-tanks?preview_theme_id=133489787016
+PASS: collections-shop-tanks-02a36a9940 | Completed: 51 | Remaining: 95
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/shop-vap-kits?preview_theme_id=133489787016
+PASS: collections-shop-vap-kits-c1d427a41b | Completed: 52 | Remaining: 94
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/vape-kits?preview_theme_id=133489787016
+PASS: collections-vape-kits-2e92e79fdb | Completed: 53 | Remaining: 93
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/100ml-nic-salt-juice?preview_theme_id=133489787016
+PASS: collections-all-products-100ml-nic-salt-juice-7b70c504e6 | Completed: 54 | Remaining: 92
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/60ml-vape-juice?preview_theme_id=133489787016
+PASS: collections-all-products-60ml-vape-juice-5d7422f435 | Completed: 55 | Remaining: 91
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/aio-vape-kit?preview_theme_id=133489787016
+PASS: collections-all-products-aio-vape-kit-83f9656146 | Completed: 56 | Remaining: 90
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/aspire-nautilus-prime-rba-head?preview_theme_id=133489787016
+PASS: collections-all-products-aspire-nautilus-prime-rba-head-ddf58a740b | Completed: 57 | Remaining: 89
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/ciro-power-unit?preview_theme_id=133489787016
+PASS: collections-all-products-ciro-power-unit-b395acec6c | Completed: 58 | Remaining: 89
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/cool-melon-30ml-nic?preview_theme_id=133489787016
+PASS: collections-all-products-cool-melon-30ml-nic-7b031b3ab3 | Completed: 59 | Remaining: 88
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/disposable-sub-ohm-tank?preview_theme_id=133489787016
+PASS: collections-all-products-disposable-sub-ohm-tank-a276783beb | Completed: 60 | Remaining: 87
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/dry-tobacco-30ml?preview_theme_id=133489787016
+PASS: collections-all-products-dry-tobacco-30ml-0cb09461c9 | Completed: 61 | Remaining: 86
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all/products/e-liquid-included?preview_theme_id=133489787016
+PASS: collections-all-products-e-liquid-included-2b93261cad | Completed: 62 | Remaining: 85
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all?page=2&preview_theme_id=133489787016
+PASS: collections-all-7de7440e94 | Completed: 63 | Remaining: 94
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/all?page=3&preview_theme_id=133489787016
+PASS: collections-all-9d7bcc44be | Completed: 64 | Remaining: 98
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections?preview_theme_id=133489787016
+PASS: collections-6a513145b1 | Completed: 65 | Remaining: 97
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/frontpage?preview_theme_id=133489787016
+PASS: collections-frontpage-894ac80dcd | Completed: 66 | Remaining: 106
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/juul-battery-and-charger-kit?preview_theme_id=133489787016
+PASS: products-juul-battery-and-charger-kit-c4e125f032 | Completed: 67 | Remaining: 105
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/e-liquid-included?preview_theme_id=133489787016
+PASS: products-e-liquid-included-f844432b48 | Completed: 68 | Remaining: 104
+CAPTURING: https://wpbingo-vapier.myshopify.com/products/for-smok-nord-2?preview_theme_id=133489787016
+PASS: products-for-smok-nord-2-a23053044d | Completed: 69 | Remaining: 103
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/life-style?preview_theme_id=133489787016
+PASS: blogs-life-style-b2f7e86ff5 | Completed: 70 | Remaining: 108
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/shorts?preview_theme_id=133489787016
+PASS: blogs-shorts-bf5679e938 | Completed: 71 | Remaining: 113
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/swimwear?preview_theme_id=133489787016
+PASS: blogs-swimwear-198362deef | Completed: 72 | Remaining: 117
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/a-beautiful-sunday-morning?preview_theme_id=133489787016
+PASS: blogs-fashion-a-beautiful-sunday-morning-1ded913c1a | Completed: 73 | Remaining: 116
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/traveling-solo-is-awesome?preview_theme_id=133489787016
+PASS: blogs-fashion-traveling-solo-is-awesome-de3217d0a3 | Completed: 74 | Remaining: 115
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/2024?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-2024-4e16ee4dac | Completed: 75 | Remaining: 114
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-hot-853b2cd9b4 | Completed: 76 | Remaining: 113
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/mimimal?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-mimimal-d2e581c942 | Completed: 77 | Remaining: 112
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/simple?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-simple-980a815826 | Completed: 78 | Remaining: 111
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-sport-638a7968d9 | Completed: 79 | Remaining: 110
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/fashion/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-fashion-tagged-trend-128558dfa6 | Completed: 80 | Remaining: 109
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-news-tagged-hot-be70da2293 | Completed: 81 | Remaining: 108
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/tagged/simple?preview_theme_id=133489787016
+PASS: blogs-news-tagged-simple-ee8c308ede | Completed: 82 | Remaining: 107
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-news-tagged-sport-fe203e9ecc | Completed: 83 | Remaining: 106
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/news/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-news-tagged-trend-5c9d5cfff4 | Completed: 84 | Remaining: 105
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio?preview_theme_id=133489787016
+PASS: blogs-portfolio-11bd6c7662 | Completed: 85 | Remaining: 104
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/2024?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-2024-4248a327e9 | Completed: 86 | Remaining: 104
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/hot?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-hot-9f32c2db93 | Completed: 87 | Remaining: 103
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/mimimal?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-mimimal-6b6764cefe | Completed: 88 | Remaining: 102
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/simple?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-simple-b377cf3eed | Completed: 89 | Remaining: 102
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/sport?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-sport-e568a5dccb | Completed: 90 | Remaining: 101
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/tagged/trend?preview_theme_id=133489787016
+PASS: blogs-portfolio-tagged-trend-abb8b7e2f6 | Completed: 91 | Remaining: 100
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/mobile-app-design?preview_theme_id=133489787016
+PASS: blogs-portfolio-mobile-app-design-597056bfee | Completed: 92 | Remaining: 99
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/card-mockup-design?preview_theme_id=133489787016
+PASS: blogs-portfolio-card-mockup-design-c6aa2c73fd | Completed: 93 | Remaining: 98
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/wine-gift-box-every-day?preview_theme_id=133489787016
+PASS: blogs-portfolio-wine-gift-box-every-day-e47816f2aa | Completed: 94 | Remaining: 97
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/music-event-2022?preview_theme_id=133489787016
+PASS: blogs-portfolio-music-event-2022-664e0adcb0 | Completed: 95 | Remaining: 96
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/redesgin-concept?preview_theme_id=133489787016
+PASS: blogs-portfolio-redesgin-concept-16eda90826 | Completed: 96 | Remaining: 95
+CAPTURING: https://wpbingo-vapier.myshopify.com/blogs/portfolio/organic-drinking-water-for-you?preview_theme_id=133489787016
+PASS: blogs-portfolio-organic-drinking-water-for-you-1b36d1fc41 | Completed: 97 | Remaining: 94
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/smok-novo-cartridge?preview_theme_id=133489787016
+PASS: collections-best-vapes-products-smok-novo-cartridge-bd0a802509 | Completed: 98 | Remaining: 93
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/menthol-e-cigarette-kit?preview_theme_id=133489787016
+PASS: collections-best-vapes-products-menthol-e-cigarette-kit-f170453895 | Completed: 99 | Remaining: 92
+CAPTURING: https://wpbingo-vapier.myshopify.com/collections/best-vapes/products/dry-tobacco-30ml?preview_theme_id=133489787016
+PASS: collections-best-vapes-products-dry-tobacco-30ml-ce0f3b61be | Completed: 100 | Remaining: 91
+========== CRAWL REPORT ==========
+DISCOVERED: 191
+COMPLETED: 100
+FAILED: 0
+REMAINING: 91
+RESOURCE REFERENCES: 893

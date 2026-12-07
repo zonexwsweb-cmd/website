@@ -1,0 +1,88 @@
+{
+  "articles": [
+    {
+      "id": "art-001",
+      "handle": "beginners-guide-to-vaping",
+      "title": "A Complete Beginner's Guide to Vaping",
+      "blog": "news",
+      "author": "Vapier Team",
+      "date": "2024-11-15",
+      "date_display": "November 15, 2024",
+      "tags": ["guide", "beginner", "tips"],
+      "excerpt": "New to vaping? This comprehensive guide walks you through everything you need to know — from choosing your first device to understanding e-liquid options.",
+      "image": "../assets/images/product-featured.webp",
+      "image_alt": "Beginner's guide to vaping"
+    },
+    {
+      "id": "art-002",
+      "handle": "pod-vs-mod-which-is-right",
+      "title": "Pod System vs Vape Mod: Which Is Right for You?",
+      "blog": "news",
+      "author": "Vapier Team",
+      "date": "2024-10-28",
+      "date_display": "October 28, 2024",
+      "tags": ["pods", "mods", "comparison"],
+      "excerpt": "Trying to decide between a pod system and a full vape mod? We break down the pros and cons of each to help you make the right choice for your lifestyle.",
+      "image": "../assets/images/product-4.webp",
+      "image_alt": "Pod vs mod comparison"
+    },
+    {
+      "id": "art-003",
+      "handle": "understanding-nicotine-salts",
+      "title": "Understanding Nicotine Salts vs Freebase Nicotine",
+      "blog": "news",
+      "author": "Vapier Team",
+      "date": "2024-10-10",
+      "date_display": "October 10, 2024",
+      "tags": ["nicotine", "e-liquid", "science"],
+      "excerpt": "What is the difference between nicotine salts and freebase nicotine? Learn how each affects your vaping experience and which suits your needs.",
+      "image": "../assets/images/product-2.webp",
+      "image_alt": "Nicotine salt e-liquid bottles"
+    },
+    {
+      "id": "art-004",
+      "handle": "how-to-maintain-your-vape",
+      "title": "How to Maintain Your Vape Device for Longer Life",
+      "blog": "lifestyle",
+      "author": "Vapier Team",
+      "date": "2024-09-22",
+      "date_display": "September 22, 2024",
+      "tags": ["maintenance", "tips", "care"],
+      "excerpt": "Proper maintenance extends your device's lifespan and keeps performance at its best. Follow our step-by-step guide to cleaning coils, priming wicks, and storage.",
+      "image": "../assets/images/product-9.webp",
+      "image_alt": "Vape coil maintenance"
+    },
+    {
+      "id": "art-005",
+      "handle": "top-5-flavours-of-2024",
+      "title": "Top 5 E-Liquid Flavours of 2024",
+      "blog": "lifestyle",
+      "author": "Vapier Team",
+      "date": "2024-09-05",
+      "date_display": "September 5, 2024",
+      "tags": ["e-liquid", "flavour", "review"],
+      "excerpt": "From tropical fruits to creamy desserts, 2024 has delivered some incredible e-liquid flavours. Here are our five staff picks that you absolutely must try.",
+      "image": "../assets/images/product-3.webp",
+      "image_alt": "E-liquid flavour bottles"
+    },
+    {
+      "id": "art-006",
+      "handle": "vaping-regulations-explained",
+      "title": "Vaping Regulations: What You Need to Know",
+      "blog": "news",
+      "author": "Vapier Team",
+      "date": "2024-08-18",
+      "date_display": "August 18, 2024",
+      "tags": ["regulations", "legal", "news"],
+      "excerpt": "Vaping regulations vary by region and are constantly evolving. Stay informed about the rules in your area with our up-to-date regulatory overview.",
+      "image": "../assets/images/about-hero.webp",
+      "image_alt": "Vaping regulations document"
+    }
+  ],
+  "blogs": [
+    { "handle": "news", "title": "News" },
+    { "handle": "lifestyle", "title": "Lifestyle" },
+    { "handle": "reviews", "title": "Reviews" }
+  ],
+  "tags": ["guide", "beginner", "tips", "pods", "mods", "comparison", "nicotine", "e-liquid", "maintenance", "flavour", "review", "news", "regulations"]
+}
